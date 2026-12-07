@@ -90,7 +90,7 @@ To stop: press `Ctrl+C` in the terminal running `start-demo.sh`. The database ke
 
 | Concept | In the database | In the app |
 |---|---|---|
-| ER model → relational schema | `DBMS_Project_Submission/Document_3_ERD_and_Schema.md`, ER diagram | Database screen (diagram, tables, keys) |
+| ER model → relational schema | `docs/schema_documented.sql` | Database screen (diagram, tables, keys) |
 | Primary, foreign, composite keys | `status_history (complaint_id, history_seq)`, `milestone_tests` FK on `(project_id, milestone_num)` | Database screen → Tables |
 | Weak entity | `status_history` | My Reports timeline |
 | Normalization (3NF/BCNF) | Document 3, section 7; phones split into `citizen_phones` | — |
