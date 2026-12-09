@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "ROADWATCH",
+    "slug": "roadwatch",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "roadwatch",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "in.roadwatch.app",
+      "infoPlist": {
+        "NSMotionUsageDescription": "Bump Radar uses motion to feel potholes while you ride."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "in.roadwatch.app"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#151923"
+        }
+      ],
+      "expo-image",
+      "expo-maps",
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "ROADWATCH uses your location to place a report on the right road and ward.",
+          "locationAlwaysAndWhenInUsePermission": "Bump Radar uses your location during a ride, including with the screen off, to mark where the road jolted. It stops when you end the ride.",
+          "locationAlwaysPermission": "Bump Radar uses your location during a ride, including with the screen off, to mark where the road jolted. It stops when you end the ride.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true,
+          "isAndroidForegroundServiceEnabled": true
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "ROADWATCH uses the camera to photograph road damage."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose a photo of the road damage to report."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "ROADWATCH records a short voice note when you choose to describe the road damage by speaking."
+        }
+      ],
+      "expo-sharing"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

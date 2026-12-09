@@ -17,6 +17,7 @@ services:
       - ./docs/schema_documented.sql:/docker-entrypoint-initdb.d/03_schema_documented.sql
       - ./docs/seed_wireframes.sql:/docker-entrypoint-initdb.d/04_seed_wireframes.sql
       - ./docs/schema_wow.sql:/docker-entrypoint-initdb.d/05_schema_wow.sql
+      - ./docs/seed_goa.sql:/docker-entrypoint-initdb.d/06_seed_goa.sql
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres -d roadwatch"]
       interval: 5s

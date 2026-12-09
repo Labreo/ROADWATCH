@@ -1,0 +1,21 @@
+{
+  "what": "Average public cost of repairing one pothole in Goa, used for the report page's 'costs the public about' line.",
+  "rupees_per_pothole": 16149,
+  "derivation": "Rs 30.52 crore spent on jet-patcher repairs / 18,899 potholes repaired = Rs 16,149 each",
+  "source": {
+    "statement": "Goa PWD minister's reply in the Legislative Assembly, reported by The Goan",
+    "title": "Jet-patching roads cost exchequer Rs 16K per pothole",
+    "url": "https://thegoan.net/goa-news/%EF%BB%BFjetpatching-roads-cost-exchequer-rs-16k-per-pothole/117131.html",
+    "published": "2024-09-19"
+  },
+  "context": [
+    {
+      "fact": "Goa PWD spent Rs 42.61 crore on pothole repairs between 2023-24 and 2025-26, through 15 contractors who must repair defects within their warranty at their own cost",
+      "url": "https://www.prudentmedia.in/general/pwd-spends-rs-4261-crore-on-pothole-repairs-over-three-years/38192.html",
+      "published": "2026-09-16"
+    }
+  ],
+  "food_order_rupees": 400,
+  "food_order_note": "Round figure for an average food-delivery order, used only to make the amount relatable.",
+  "checked": "2026-12-03"
+}

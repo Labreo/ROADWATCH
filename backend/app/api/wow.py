@@ -75,9 +75,10 @@ SELECT c.cluster, c.hits, c.rides, c.mean_intensity, c.peak_intensity, c.complai
        r.id AS road_id, r.name AS road_name, a.department_code AS authority
 FROM clusters c
 LEFT JOIN LATERAL (
-    SELECT id, name, authority_id FROM roads
-    WHERE ST_DWithin(geom::geography, c.centre::geography, 25)
-    ORDER BY geom::geography <-> c.centre::geography LIMIT 1
+    -- Use the real OpenStreetMap centre line where the Road Twin has cached it.
+    SELECT rd.id, rd.name, rd.authority_id FROM roads rd LEFT JOIN road_osm_lines o ON o.road_id = rd.id
+    WHERE ST_DWithin(COALESCE(o.geom, rd.geom)::geography, c.centre::geography, 25)
+    ORDER BY COALESCE(o.geom, rd.geom)::geography <-> c.centre::geography LIMIT 1
 ) r ON TRUE
 LEFT JOIN authorities a ON a.id = COALESCE(
     (SELECT x.id FROM authorities x WHERE ST_Contains(x.geom_boundary, c.centre) ORDER BY ST_Area(x.geom_boundary) LIMIT 1),
@@ -96,13 +97,14 @@ def _promote_confirmed(actor: str) -> list:
         where = spot["road_name"] or "an unmapped street"
         with tx(actor, "Detected by Bump Radar") as cur:
             cur.execute(
-                """INSERT INTO complaints (title, description, category, geom, status, priority, target_resolution_hours)
-                   VALUES (%s, %s, 'pothole', ST_SetSRID(ST_MakePoint(%s, %s), 4326), 'routed', %s, %s)
+                """INSERT INTO complaints (title, description, category, geom, status, priority, target_resolution_hours, road_id)
+                   VALUES (%s, %s, 'pothole', ST_SetSRID(ST_MakePoint(%s, %s), 4326), 'routed', %s, %s, %s)
                    RETURNING id, assigned_authority_id, road_id""",
                 (f"Sensor-detected pothole on {where}"[:255],
                  f"Bump Radar: {spot['hits']} shocks from {spot['rides']} separate rides within {CLUSTER_EPS_M} m "
                  f"(peak {spot['peak_intensity']} m/s², mean {spot['mean_intensity']} m/s²). {severity.capitalize()} road damage likely.",
-                 spot["lon"], spot["lat"], 5 if severity == "severe" else 4, 48 if severity == "severe" else 72))
+                 spot["lon"], spot["lat"], 5 if severity == "severe" else 4, 48 if severity == "severe" else 72,
+                 spot["road_id"]))
             report = cur.fetchone()
             cur.execute(
                 """UPDATE ride_bumps SET complaint_id = %s
@@ -139,9 +141,10 @@ def bump_clusters():
 @router.get("/bumps/demo-route")
 def demo_route(road_code: str = "MARINE-DR-01"):
     """Points along a real road, for the 'simulate a ride' replay when no phone is at hand."""
+    # Prefer the real OpenStreetMap centre line once the Road Twin has cached it.
     road = one(
-        """SELECT r.name, ST_AsGeoJSON(r.geom)::json -> 'coordinates' AS coordinates
-           FROM roads r WHERE r.road_code = %s""", (road_code,))
+        """SELECT r.name, ST_AsGeoJSON(COALESCE(o.geom, r.geom))::json -> 'coordinates' AS coordinates
+           FROM roads r LEFT JOIN road_osm_lines o ON o.road_id = r.id WHERE r.road_code = %s""", (road_code,))
     if not road:
         raise HTTPException(status_code=404, detail="Road not found")
     return road

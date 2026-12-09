@@ -42,7 +42,10 @@ docs/*
 !docs/schema_documented.sql
 !docs/seed_wireframes.sql
 !docs/schema_wow.sql
+!docs/seed_goa.sql
 README.md
+!mobile/README.md
+!supabase/data/*/README.md
 *.zip
 *.docx
 *.pdf
@@ -54,3 +57,12 @@ post_mortem_analysis
 
 # Local secrets (Google sign-in)
 .roadwatch-secrets
+
+# Private call transcripts (QS ImpACT team calls)
+Demo_Kit/qs-impact/call-*-transcript.txt
+
+# QS video: downloaded footage, music, icons and the voice recording stay local
+Demo_Kit/qs-impact/video/footage/
+Demo_Kit/qs-impact/video/audio/
+Demo_Kit/qs-impact/video/out/
+Demo_Kit/qs-impact/video/gate3/.frames/

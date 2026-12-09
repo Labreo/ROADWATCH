@@ -36,6 +36,7 @@ const VIEW_TITLES: Record<string, { label: string; section: string }> = {
   admin:        { label: 'Operations Center',                section: 'System'         },
   database:     { label: 'Database Explorer',                section: 'System'         },
   showcase:     { label: 'Showcase Cockpit', section: 'Live Showcase'  },
+  roadtwin:     { label: 'Road Twin 3D', section: 'Intelligence' },
   pothole3d:    { label: 'img2threejs 3D Pothole Studio',    section: '3D Engineering' },
   monsoon:      { label: 'MonsoonShield Flood Predictor',    section: 'Intelligence'   },
   civictrust:   { label: 'CivicTrust & Statutory RTI',       section: 'Accountability' },
@@ -128,7 +129,7 @@ export default function TopNav() {
     <header role="banner" className="sticky top-0 z-[1005] w-full h-14 glass-frosted px-4 lg:px-6 flex items-center justify-between gap-3 shrink-0">
 
       {/* Left: burger + breadcrumb */}
-      <div className="flex items-center gap-3 min-w-0">
+      <div className="flex items-center gap-3 min-w-0 shrink-0 sm:shrink">
         <button
           onClick={toggleSidebar}
           className="lg:hidden p-2 rounded-xl border border-white/[0.06] hover:bg-white/[0.04] transition-all text-slate-400 hover:text-slate-100 btn-press"
@@ -136,6 +137,9 @@ export default function TopNav() {
         >
           <Menu className="w-4 h-4" />
         </button>
+
+        {/* Phones: just the screen name, no search box */}
+        <h1 className="sm:hidden max-w-[120px] truncate text-[13px] font-black text-slate-100">{viewMeta.label}</h1>
 
         {/* Breadcrumb */}
         <div className="hidden sm:flex items-center gap-1.5 min-w-0">
@@ -150,7 +154,7 @@ export default function TopNav() {
       </div>
 
       {/* Center: Search */}
-      <div className="flex-1 max-w-[380px] relative">
+      <div className="hidden sm:block flex-1 max-w-[380px] relative">
         <Search className={`absolute top-1/2 -translate-y-1/2 left-3 w-3.5 h-3.5 transition-colors duration-200 ${searchFocused ? 'text-cyan-400' : 'text-[#45455a]'}`} />
         <input
           type="text"
@@ -180,7 +184,8 @@ export default function TopNav() {
           }`}
           title="Open Showcase Mode"
         >
-          <span>★ Showcase Mode</span>
+          <span className="sm:hidden">★ Showcase</span>
+          <span className="hidden sm:inline">★ Showcase Mode</span>
         </button>
 
         {/* Quick 3D Pothole Studio Modal Trigger */}
@@ -215,10 +220,10 @@ export default function TopNav() {
         </button>
 
         {/* Region selector */}
-        <RegionSelector />
+        <div className="hidden sm:block"><RegionSelector /></div>
 
         {/* A11y settings */}
-        <div className="relative" ref={a11yDropdownRef}>
+        <div className="relative hidden sm:block" ref={a11yDropdownRef}>
           <button
             onClick={() => { setA11yOpen(!a11yOpen); setNotifOpen(false); }}
             className="p-2 rounded-xl border border-white/[0.06] hover:bg-white/[0.05] transition-all text-[#55555f] hover:text-slate-200 btn-press"
@@ -238,7 +243,7 @@ export default function TopNav() {
         {/* Theme toggle */}
         <button
           onClick={toggleTheme}
-          className="p-2 rounded-xl border border-white/[0.06] hover:bg-white/[0.05] transition-all text-[#55555f] hover:text-slate-200 btn-press"
+          className="hidden sm:block p-2 rounded-xl border border-white/[0.06] hover:bg-white/[0.05] transition-all text-[#55555f] hover:text-slate-200 btn-press"
           aria-label={t('theme.toggle')}
           aria-pressed={theme === 'light'}
         >

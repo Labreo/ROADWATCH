@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+@import 'uniwind';
+@import 'heroui-native/styles';
+
+/* ROADWATCH palette: asphalt neutrals with a safety-orange accent (road-works signage). */
+@layer theme {
+  /* :root is needed for Uniwind to apply these on phones (web reads them either way). */
+  :root {
+    @variant light {
+      --accent: oklch(0.68 0.19 47);
+      --accent-foreground: oklch(0.99 0 0);
+      --hazard: oklch(0.6 0.22 25);
+      --hazard-foreground: oklch(0.99 0 0);
+      --fixed: oklch(0.66 0.15 155);
+      --fixed-foreground: oklch(0.99 0 0);
+    }
+    @variant dark {
+      --background: oklch(0.17 0.012 255);
+      --surface: oklch(0.215 0.014 255);
+      --accent: oklch(0.74 0.18 52);
+      --accent-foreground: oklch(0.18 0.02 50);
+      --hazard: oklch(0.68 0.2 25);
+      --hazard-foreground: oklch(0.99 0 0);
+      --fixed: oklch(0.74 0.15 155);
+      --fixed-foreground: oklch(0.16 0.02 155);
+    }
+  }
+}
+
+@theme inline {
+  --color-hazard: var(--hazard);
+  --color-hazard-foreground: var(--hazard-foreground);
+  --color-fixed: var(--fixed);
+  --color-fixed-foreground: var(--fixed-foreground);
+}
+
+@theme {
+  --font-normal: 'Inter_400Regular';
+  --font-medium: 'Inter_500Medium';
+  --font-semibold: 'Inter_600SemiBold';
+  --font-bold: 'Inter_700Bold';
+}

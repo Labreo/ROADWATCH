@@ -882,6 +882,8 @@ body {
 }
 html {
   font-size: var(--font-size-base);
+  /* Stop phones from zooming the page out when a wide element pokes past the edge. */
+  overflow-x: clip;
 }
 
 /* High-contrast mode — WCAG 1.4.6 Contrast (Enhanced) */

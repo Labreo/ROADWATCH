@@ -379,3 +379,56 @@ def test_safe_corridor_shock_free_router():
     assert code == 200 and data["recommended_safe_corridor"] and data["high_hazard_direct_corridor"]
     assert data["recommended_safe_corridor"]["stability_score"] >= data["high_hazard_direct_corridor"]["stability_score"]
 
+
+
+def test_road_twin_is_public_and_small():
+    code, roads = call("/screens/road-twin/roads")
+    assert code == 200 and roads
+    road = roads[0]["id"]
+    code, twin = call(f"/screens/road-twin/{road}?length_m=1000")
+    assert code == 200
+    assert twin["window"]["length_m"] <= 1000 and len(twin["centre_line"]) >= 2
+    for pothole in twin["potholes"]:
+        assert pothole["reports"] == len(pothole["report_ids"]) >= 1
+    # The whole 1 km model must stay small enough for a phone (mentor's question).
+    assert len(json.dumps(twin)) < 200_000
+    assert call(f"/screens/road-twin/{road}?length_m=5000")[0] == 422
+    assert call(f"/screens/road-twin/{road}/landmarks?tiles=1;DROP", {})[0] == 422
+
+
+def test_reports_near_each_other_are_one_pothole():
+    code, twin = call("/screens/road-twin/8?length_m=1000")
+    if code != 200 or not twin["potholes"]:
+        pytest.skip("no Marine Drive reports in this database")
+    xs = [(p["x"], p["y"]) for p in twin["potholes"]]
+    for i, a in enumerate(xs):
+        for b in xs[i + 1:]:
+            assert ((a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2) ** 0.5 >= twin["duplicate_radius_m"]
+
+
+def test_dense_potholes_flag_the_whole_stretch():
+    from app.api.road_twin import _resurface_stretches
+    # 0 and 3 m are one pothole; with 30, 60 and 95 m that is 4 potholes inside 100 m.
+    stretches = _resurface_stretches([0, 3, 30, 60, 95, 400])
+    assert len(stretches) == 1
+    s = stretches[0]
+    assert s["potholes"] == 4 and s["reports"] == 5
+    assert s["start_m"] == 1.5 and s["end_m"] == 95
+    # Three potholes in 100 m, or four spread over 300 m, are not enough.
+    assert _resurface_stretches([0, 40, 80]) == []
+    assert _resurface_stretches([0, 101, 202, 303]) == []
+
+
+def test_resurfacing_stretches_and_nearby_reports_are_public():
+    code, body = call("/screens/road-twin/stretches")
+    assert code == 200 and body["rule"] == {"window_m": 100, "min_potholes": 4}
+    for s in body["stretches"]:
+        assert s["potholes"] >= 4 and s["end_m"] - s["start_m"] <= 100 * s["potholes"]
+    # A citizen standing on an open report sees it as a possible duplicate.
+    code, report = call("/screens/complaints?region=IN")
+    open_report = next(r for r in report if r.get("status") in ("pending", "routed", "in_progress")
+                       and r.get("category") == "pothole" and r.get("coordinates"))
+    lon, lat = open_report["coordinates"]  # [longitude, latitude]
+    code, near = call(f"/screens/road-twin/nearby?lat={lat}&lon={lon}")
+    assert code == 200 and any(r["id"] == open_report["id"] and r["distance_m"] < 1 for r in near["reports"])
+    assert call("/screens/road-twin/nearby?lat=999&lon=0")[0] == 422

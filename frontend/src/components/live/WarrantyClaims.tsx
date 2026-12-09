@@ -52,15 +52,26 @@ export default function WarrantyClaims() {
               rowKey={c => c.complaint_id}
               empty="No report falls inside a contractor's warranty period."
               columns={[
-                { head: 'Report', cell: c => <div><Mono tone="cyan">#{c.complaint_id}</Mono><p className="text-xs text-[var(--fg-dim)]">{c.title}</p></div> },
-                { head: 'Road', cell: c => c.road_name },
-                { head: 'Contractor', cell: c => <div>{c.contractor}<p className="text-xs text-[var(--fg-dim)]">{c.project}</p></div> },
+                {
+                  head: 'Report',
+                  cell: c => (
+                    <div>
+                      <Mono tone="cyan">#{c.complaint_id}</Mono><p className="text-xs text-[var(--fg-dim)]">{c.title}</p>
+                      {/* Phones show only this column, the amount and the button, so name the contractor here. */}
+                      <p className="mt-1 text-xs md:hidden">{c.contractor} · {c.road_name}</p>
+                      <p className="text-xs text-[var(--fg-dim)] md:hidden">warranty until {shortDate(c.warranty_end_date)}</p>
+                    </div>
+                  ),
+                },
+                { head: 'Road', className: 'hidden md:table-cell', cell: c => c.road_name },
+                { head: 'Contractor', className: 'hidden md:table-cell', cell: c => <div>{c.contractor}<p className="text-xs text-[var(--fg-dim)]">{c.project}</p></div> },
                 {
                   head: 'Warranty',
+                  className: 'hidden md:table-cell',
                   cell: c => <div><Badge tone="emerald">{c.warranty_type.replace('_', ' ')}</Badge><p className="mt-1 text-xs text-[var(--fg-dim)]">until {shortDate(c.warranty_end_date)}</p></div>,
                 },
-                { head: 'Filed', cell: c => shortDate(c.created_at) },
-                { head: 'Status', cell: c => <StatusBadge status={c.status} /> },
+                { head: 'Filed', className: 'hidden md:table-cell', cell: c => shortDate(c.created_at) },
+                { head: 'Status', className: 'hidden md:table-cell', cell: c => <StatusBadge status={c.status} /> },
                 { head: 'Owed', cell: c => <Mono tone="amber">{money(c.estimated_cost)}</Mono> },
                 {
                   head: '',

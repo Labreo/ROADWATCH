@@ -1,0 +1,8700 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-03T15:39:20Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 559620463,
+  "lat": 15.3761374,
+  "lon": 73.8403150,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 625392708,
+  "lat": 15.6009706,
+  "lon": 73.7614560,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 724238826,
+  "lat": 15.2692232,
+  "lon": 73.9538574,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 987922894,
+  "lat": 15.6043589,
+  "lon": 73.8202828,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 1037426144,
+  "lat": 15.6081609,
+  "lon": 73.8236592,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 1338056838,
+  "lat": 15.6162686,
+  "lon": 73.7903957,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 1601398555,
+  "lat": 15.6161585,
+  "lon": 73.7859098,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 1656613849,
+  "lat": 15.6029832,
+  "lon": 73.8174969,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Opposite St. Anthony High School, Duler Ground Road, Karaswada",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "emergency": "yes",
+    "healthcare": "clinic",
+    "name": "Sankalp Nursing Home",
+    "social_facility": "nursing_home",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 1687186915,
+  "lat": 15.4953052,
+  "lon": 73.8312867,
+  "tags": {
+    "amenity": "school",
+    "name": "Seventh Day Adventist English School"
+  }
+},
+{
+  "type": "node",
+  "id": 1687472834,
+  "lat": 15.5895358,
+  "lon": 73.8169357,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 1688110100,
+  "lat": 15.4752673,
+  "lon": 73.9637478,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 1688230357,
+  "lat": 15.4483387,
+  "lon": 73.9717978,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2207107909,
+  "lat": 15.5106173,
+  "lon": 73.7694653,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Aurveda clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 2210133972,
+  "lat": 15.4018080,
+  "lon": 73.9866769,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2210134008,
+  "lat": 15.4040879,
+  "lon": 73.9842951,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2210134012,
+  "lat": 15.4042969,
+  "lon": 73.9842846,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2210134029,
+  "lat": 15.4051541,
+  "lon": 73.9841418,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2222032925,
+  "lat": 15.5998302,
+  "lon": 73.8294194,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 2222032936,
+  "lat": 15.6002469,
+  "lon": 73.8298999,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 2222032948,
+  "lat": 15.6048406,
+  "lon": 73.8302993,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2222032954,
+  "lat": 15.6074283,
+  "lon": 73.8297997,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2222032965,
+  "lat": 15.6104557,
+  "lon": 73.8295789,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2630232922,
+  "lat": 15.6281635,
+  "lon": 73.7683630,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2641410734,
+  "lat": 15.3947852,
+  "lon": 73.9936978,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 2642583008,
+  "lat": 15.5187565,
+  "lon": 73.7677779,
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Primara Abade Faria"
+  }
+},
+{
+  "type": "node",
+  "id": 2675635998,
+  "lat": 15.5101984,
+  "lon": 73.7845176,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Polyclinic"
+  }
+},
+{
+  "type": "node",
+  "id": 2675636069,
+  "lat": 15.6213933,
+  "lon": 73.7682584,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 2782753282,
+  "lat": 15.3759612,
+  "lon": 73.9278871,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 3244375305,
+  "lat": 15.2893144,
+  "lon": 73.9543227,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Paolo bus station"
+  }
+},
+{
+  "type": "node",
+  "id": 3250334734,
+  "lat": 15.4791288,
+  "lon": 73.8121499,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Adarsh Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 3289823878,
+  "lat": 15.2741821,
+  "lon": 73.9572573,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Old Bus Stand"
+  }
+},
+{
+  "type": "node",
+  "id": 3289901176,
+  "lat": 15.2762857,
+  "lon": 73.9145714,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Colva Beach",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 3289988157,
+  "lat": 15.5893910,
+  "lon": 73.7642300,
+  "tags": {
+    "amenity": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 3751328221,
+  "lat": 15.4620225,
+  "lon": 73.9600796,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 3751331026,
+  "lat": 15.4613472,
+  "lon": 73.9600071,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 3751349349,
+  "lat": 15.4745661,
+  "lon": 73.9639233,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 4107837421,
+  "lat": 15.2322023,
+  "lon": 73.9431810,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Dr. Belinda Viegas-Muehler Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4114502623,
+  "lat": 15.2747345,
+  "lon": 73.9779050,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Near Power House, Aquem",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dr. Lawande's Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4114541591,
+  "lat": 15.2130010,
+  "lon": 73.9755000,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Dr. Subhash Nagzekar Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4236980191,
+  "lat": 15.2736025,
+  "lon": 73.9629900,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Kamat Criticare & Research Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4236991092,
+  "lat": 15.2732410,
+  "lon": 73.9625850,
+  "tags": {
+    "amenity": "school",
+    "name": "Adarsh High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4236996890,
+  "lat": 15.2815950,
+  "lon": 73.9641100,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Near St. Joaquim Chappel, Barda",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Mother Care Hospital, South Goa",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4237521797,
+  "lat": 15.4882450,
+  "lon": 73.8167650,
+  "tags": {
+    "amenity": "school",
+    "name": "Dr. T.B. Cunha Government Higher Secondary School"
+  }
+},
+{
+  "type": "node",
+  "id": 4247760994,
+  "lat": 15.2765910,
+  "lon": 73.9553900,
+  "tags": {
+    "amenity": "school",
+    "name": "Mahila Nutan English High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4247936989,
+  "lat": 15.2739370,
+  "lon": 73.9731200,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Kerker Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4248832494,
+  "lat": 15.2564610,
+  "lon": 73.9656500,
+  "tags": {
+    "amenity": "school",
+    "name": "Rosary High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4259823389,
+  "lat": 15.4717760,
+  "lon": 73.8134600,
+  "tags": {
+    "amenity": "school",
+    "check_date": "2026-01-09",
+    "name": "Auxilium Covent High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4259963290,
+  "lat": 15.4848420,
+  "lon": 73.8115837,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "781, St. Mayrs Colony, Near Stella Miramar",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Trinity Health Care and Medical Research",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4260442890,
+  "lat": 15.2710180,
+  "lon": 73.9720100,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Royal Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4260460290,
+  "lat": 15.2601000,
+  "lon": 73.9820000,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Prabhu Dessai Hospitals Private Limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4260543290,
+  "lat": 15.2773799,
+  "lon": 73.9595480,
+  "tags": {
+    "amenity": "school",
+    "name": "St Anthony High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4265654396,
+  "lat": 15.4425110,
+  "lon": 73.8950500,
+  "tags": {
+    "amenity": "school",
+    "name": "Pilar Mission Seminary"
+  }
+},
+{
+  "type": "node",
+  "id": 4269295989,
+  "lat": 15.2715310,
+  "lon": 73.9649350,
+  "tags": {
+    "amenity": "school",
+    "name": "New Era High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4271981392,
+  "lat": 15.3789080,
+  "lon": 73.8790300,
+  "tags": {
+    "amenity": "clinic",
+    "name": "apna clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4272046791,
+  "lat": 15.3881855,
+  "lon": 73.8649800,
+  "tags": {
+    "amenity": "school",
+    "name": "airway public school"
+  }
+},
+{
+  "type": "node",
+  "id": 4281444194,
+  "lat": 15.5909470,
+  "lon": 73.9483260,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Mardolkar"
+  }
+},
+{
+  "type": "node",
+  "id": 4283671694,
+  "lat": 15.2771495,
+  "lon": 73.9605105,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Opp b p s club, behind astro housing society, pagifond, margoa",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "email": "info@gracecardiachospital.com",
+    "name": "Grace Intensive Cardiac Care Center",
+    "source": "OpenGovernmentData",
+    "website": "https://gracecardiachospital.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4286129191,
+  "lat": 15.3946020,
+  "lon": 73.8319400,
+  "tags": {
+    "amenity": "school",
+    "name": "Vidya Mandir Secondary School"
+  }
+},
+{
+  "type": "node",
+  "id": 4286276690,
+  "lat": 15.3971710,
+  "lon": 73.8117400,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Dr. M.M. Mesquita Maternity & Eye Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4286313289,
+  "lat": 15.4047020,
+  "lon": 73.8191000,
+  "tags": {
+    "amenity": "hospital",
+    "name": "INHS Jeevanti"
+  }
+},
+{
+  "type": "node",
+  "id": 4290187492,
+  "lat": 15.4679330,
+  "lon": 73.9625960,
+  "tags": {
+    "amenity": "school",
+    "name": "Mahanandu Naik High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4290644668,
+  "lat": 15.6188257,
+  "lon": 73.7690337,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 4291023405,
+  "lat": 15.4971793,
+  "lon": 73.9322459,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Sushruti Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4291023407,
+  "lat": 15.2383200,
+  "lon": 74.0245620,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Shri Damodar Nursing Home"
+  }
+},
+{
+  "type": "node",
+  "id": 4291023694,
+  "lat": 15.2488600,
+  "lon": 74.0016390,
+  "tags": {
+    "amenity": "school",
+    "name": "Govt. Primary School"
+  }
+},
+{
+  "type": "node",
+  "id": 4291027536,
+  "lat": 15.2923320,
+  "lon": 74.0404050,
+  "tags": {
+    "amenity": "school",
+    "name": "Trinity primary school"
+  }
+},
+{
+  "type": "node",
+  "id": 4291047007,
+  "lat": 15.2916914,
+  "lon": 74.0243421,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Salcete",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "PHC, Curtorim",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4291048902,
+  "lat": 15.5010740,
+  "lon": 73.8660150,
+  "tags": {
+    "amenity": "school",
+    "name": "Animation and Art School"
+  }
+},
+{
+  "type": "node",
+  "id": 4292517393,
+  "lat": 15.5976160,
+  "lon": 73.7899060,
+  "tags": {
+    "amenity": "school",
+    "name": "International School Of Acupuncture"
+  }
+},
+{
+  "type": "node",
+  "id": 4292517403,
+  "lat": 15.5998930,
+  "lon": 73.8087540,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Near St. Xaviers College",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Ankur Nursing Home",
+    "phone": "08322265588",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4292651097,
+  "lat": 15.6253550,
+  "lon": 73.8580600,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Dhumaskar Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4292676694,
+  "lat": 15.6191760,
+  "lon": 73.8397560,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Chaitanya Mental Health Care Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4292982289,
+  "lat": 15.4001780,
+  "lon": 74.0099550,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Market, Upper Bazaar",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Ponda IVF Clinic, Infertility & Endoscopy Center",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4294057389,
+  "lat": 15.3699670,
+  "lon": 73.9479030,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Coral Clinic Systems"
+  }
+},
+{
+  "type": "node",
+  "id": 4294059789,
+  "lat": 15.3972830,
+  "lon": 73.9165790,
+  "tags": {
+    "amenity": "school",
+    "name": "Vidhya Vihar High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4294122093,
+  "lat": 15.3874250,
+  "lon": 73.9992750,
+  "tags": {
+    "amenity": "school",
+    "name": "Govt Primary School"
+  }
+},
+{
+  "type": "node",
+  "id": 4294149592,
+  "lat": 15.4746720,
+  "lon": 73.9638100,
+  "tags": {
+    "amenity": "school",
+    "name": "Government Primary School(Bhoma)"
+  }
+},
+{
+  "type": "node",
+  "id": 4294180290,
+  "lat": 15.4609010,
+  "lon": 73.9598530,
+  "tags": {
+    "amenity": "school",
+    "name": "New English High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4294788901,
+  "lat": 15.4091840,
+  "lon": 73.7906280,
+  "tags": {
+    "amenity": "school",
+    "isced:level": "1;2;3",
+    "name": "Deepvihar Higher Secondary School"
+  }
+},
+{
+  "type": "node",
+  "id": 4295605292,
+  "lat": 15.2905280,
+  "lon": 73.9609900,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Near Nehru Stadium",
+    "addr:postcode": "403602",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Antonio Vicante Da Costa Memorial Clinic / A V Da Costa Hospital",
+    "name:en": "AV Da Costa Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4296697405,
+  "lat": 15.4368030,
+  "lon": 73.9911700,
+  "tags": {
+    "amenity": "school",
+    "name": "Government Primary school"
+  }
+},
+{
+  "type": "node",
+  "id": 4296697925,
+  "lat": 15.4802330,
+  "lon": 74.0201100,
+  "tags": {
+    "amenity": "school",
+    "name": "Ramanata Crisna Pai Raikar School of Agriculture"
+  }
+},
+{
+  "type": "node",
+  "id": 4296818994,
+  "lat": 15.5229850,
+  "lon": 73.8268050,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Mandovi Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4297409591,
+  "lat": 15.5898490,
+  "lon": 73.8706740,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Asilo Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4298328692,
+  "lat": 15.2630540,
+  "lon": 73.9490800,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Dr. Correia Afonso Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4298358395,
+  "lat": 15.3952810,
+  "lon": 73.8058300,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sanjeevani Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4298509389,
+  "lat": 15.2737560,
+  "lon": 73.9563940,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Gracias Maternity Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4298533690,
+  "lat": 15.2754899,
+  "lon": 73.9795950,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Aquem",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Yashodhan Hospital, South Goa",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4298533691,
+  "lat": 15.2904265,
+  "lon": 73.9772615,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Infant Jesus Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4298537693,
+  "lat": 15.5403227,
+  "lon": 73.8186899,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Madhavbaug Ayurvedic Cardiac Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4298544310,
+  "lat": 15.4904267,
+  "lon": 73.8327823,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Indus Health Plus P. Ltd."
+  }
+},
+{
+  "type": "node",
+  "id": 4298547590,
+  "lat": 15.3921180,
+  "lon": 74.0051810,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Platicare Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4298564189,
+  "lat": 15.3995290,
+  "lon": 74.0060500,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Janakibai Memorial Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4298569692,
+  "lat": 15.5439170,
+  "lon": 73.7644350,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Shri Ram Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4298575490,
+  "lat": 15.5004212,
+  "lon": 73.8287032,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Dr. Rajadhyaksha Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4298578293,
+  "lat": 15.4878050,
+  "lon": 73.8210330,
+  "tags": {
+    "amenity": "clinic",
+    "name": "TRINITY PHYSIOTHERAPY CARE"
+  }
+},
+{
+  "type": "node",
+  "id": 4298578294,
+  "lat": 15.4684980,
+  "lon": 73.8482800,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dr antonio bone setter clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4298590096,
+  "lat": 15.5268460,
+  "lon": 73.8260493,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Plot No. 217 & 218, P.D.A. Colony, Panjim-Mapusa Road",
+    "addr:postcode": "403521",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "fax": "8322422824",
+    "name": "Rg Stone Urology and Laparoscopy Hospital, North Goa",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4298590098,
+  "lat": 15.4807050,
+  "lon": 73.8130830,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Diet Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4298590196,
+  "lat": 15.4906240,
+  "lon": 73.8323640,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Indus Health Plus - Goa Scan Center, Wockhardt"
+  }
+},
+{
+  "type": "node",
+  "id": 4298590197,
+  "lat": 15.4992321,
+  "lon": 73.8243011,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "AIS Clinic Goa"
+  }
+},
+{
+  "type": "node",
+  "id": 4298590995,
+  "lat": 15.4958600,
+  "lon": 73.8230650,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dr. Batra's Positive Health Clinic Private Limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4298591595,
+  "lat": 15.4864364,
+  "lon": 73.8117095,
+  "tags": {
+    "amenity": "clinic",
+    "name": "WESS - Wanda's Esthetic & Skin Solutions"
+  }
+},
+{
+  "type": "node",
+  "id": 4298608192,
+  "lat": 15.5198250,
+  "lon": 73.7675270,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Ayurveda Elixir Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4298614692,
+  "lat": 15.5904020,
+  "lon": 73.8099700,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Neogi Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4298614693,
+  "lat": 15.4974300,
+  "lon": 73.8257500,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Panaji Ultrasound Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4298615096,
+  "lat": 15.5891957,
+  "lon": 73.8133138,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Modern Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4298654589,
+  "lat": 15.5383110,
+  "lon": 73.8223710,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Sai Acupuncture Research Centre - SARC Goa"
+  }
+},
+{
+  "type": "node",
+  "id": 4300549190,
+  "lat": 15.3005270,
+  "lon": 74.0656200,
+  "tags": {
+    "amenity": "school",
+    "name": "St. Anthony High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4307338094,
+  "lat": 15.3269825,
+  "lon": 73.9896200,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Divine Medical Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4307338493,
+  "lat": 15.3388778,
+  "lon": 73.9907036,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Salcete",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "PHC, Loutolim",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4307387589,
+  "lat": 15.3073940,
+  "lon": 73.9744800,
+  "tags": {
+    "amenity": "school",
+    "name": "Government Primary School"
+  }
+},
+{
+  "type": "node",
+  "id": 4309399077,
+  "lat": 15.2111471,
+  "lon": 73.9771908,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dr. Alvaro's Dental Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4310435789,
+  "lat": 15.6478722,
+  "lon": 73.8366557,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Elshaddai House"
+  }
+},
+{
+  "type": "node",
+  "id": 4310446889,
+  "lat": 15.6318460,
+  "lon": 73.8274200,
+  "tags": {
+    "amenity": "school",
+    "name": "Tarwada"
+  }
+},
+{
+  "type": "node",
+  "id": 4311373492,
+  "lat": 15.2551400,
+  "lon": 73.9642400,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dr.Hegde Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4311373493,
+  "lat": 15.2616590,
+  "lon": 73.9549000,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Family Care Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4311472494,
+  "lat": 15.3278270,
+  "lon": 73.9016700,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Swami Ayurveda Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4311476590,
+  "lat": 15.2800800,
+  "lon": 73.9772030,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Nagarjuna Ayurvedic Clinic & Panchakarma Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4311488289,
+  "lat": 15.2780716,
+  "lon": 73.9281242,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Diet Dr Clinic Powered by Harpreet Pasricha "
+  }
+},
+{
+  "type": "node",
+  "id": 4321056994,
+  "lat": 15.4325840,
+  "lon": 73.8971900,
+  "tags": {
+    "amenity": "school",
+    "name": "Little Angels Primary School"
+  }
+},
+{
+  "type": "node",
+  "id": 4326474928,
+  "lat": 15.4035265,
+  "lon": 73.8188080,
+  "tags": {
+    "amenity": "clinic",
+    "name": "NAMC Goa"
+  }
+},
+{
+  "type": "node",
+  "id": 4336891891,
+  "lat": 15.5758190,
+  "lon": 73.9797105,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Parvati Nagar, Sarvan, Collan",
+    "addr:postcode": "403504",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Adhar Hospital, Collan",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4336891990,
+  "lat": 15.2442160,
+  "lon": 73.9390377,
+  "tags": {
+    "amenity": "school",
+    "name": "LV Educational Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4339469882,
+  "lat": 15.5978845,
+  "lon": 73.8152083,
+  "tags": {
+    "addr:city": "Mapusa",
+    "addr:postcode": "403507",
+    "addr:street": "Duler Ground Road",
+    "amenity": "clinic",
+    "name": "Dr. Tar's Polyclinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4342146390,
+  "lat": 15.2644700,
+  "lon": 74.0877700,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sudha Nursing Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4342147090,
+  "lat": 15.2572900,
+  "lon": 74.0619600,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Samrat Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4343037192,
+  "lat": 15.4187800,
+  "lon": 74.0807200,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Dr. Geeta Javali Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4343041090,
+  "lat": 15.4271986,
+  "lon": 74.0797206,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Shree Dwarka Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4344398490,
+  "lat": 15.2792930,
+  "lon": 73.9577210,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Abade Faria Road",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Borkar Nursing Home",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4359972602,
+  "lat": 15.2882258,
+  "lon": 73.9544086,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Opp Ktc Bus Stand, Madel",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr.Rebellos Clinic And Hospital",
+    "name:en": "Rebello Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 4386841301,
+  "lat": 15.2912517,
+  "lon": 73.9643349,
+  "tags": {
+    "amenity": "clinic",
+    "name": "dr. bhushan lotlikar Dental clinic",
+    "name:en": "dr. bhushan lotlikar Dental clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4386841598,
+  "lat": 15.2908575,
+  "lon": 73.9638909,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "physiotherapist",
+    "name": "Sims Physiotherapy clinic",
+    "name:en": "Sims Physiotherapy clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4389101391,
+  "lat": 15.2737814,
+  "lon": 73.9551522,
+  "tags": {
+    "amenity": "clinic",
+    "name": "DXN Health Point",
+    "name:en": "DXN Health Point"
+  }
+},
+{
+  "type": "node",
+  "id": 4463036791,
+  "lat": 15.5191948,
+  "lon": 73.8294821,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Ayurvita",
+    "name:en": "Ayurvita"
+  }
+},
+{
+  "type": "node",
+  "id": 4494008490,
+  "lat": 15.5274133,
+  "lon": 73.8263477,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Impla Cosmo",
+    "name:en": "Impla Cosmo"
+  }
+},
+{
+  "type": "node",
+  "id": 4494012693,
+  "lat": 15.5275393,
+  "lon": 73.8263016,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Indus seafarers health and welfare centre",
+    "name:en": "Indus seafarers health and welfare centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4506229691,
+  "lat": 15.2571734,
+  "lon": 73.9199672,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Ayur Mantra",
+    "name:en": "Ayur Mantra"
+  }
+},
+{
+  "type": "node",
+  "id": 4548145297,
+  "lat": 15.2848671,
+  "lon": 73.9774371,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dental Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4548148362,
+  "lat": 15.2826195,
+  "lon": 73.9782912,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Saikrupa Dental Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4556816690,
+  "lat": 15.2174324,
+  "lon": 73.9412239,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Swami Ayurvedic Clinic",
+    "name:en": "Swami Ayurvedic Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4558623274,
+  "lat": 15.6051959,
+  "lon": 73.8131687,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Tooth Fairy Dental Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4559953280,
+  "lat": 15.5324374,
+  "lon": 73.8243371,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Central Diagnostic Laboratory and Research Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4561875188,
+  "lat": 15.4832215,
+  "lon": 73.8109923,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dr. Ashutosh Nadkarni Ayurvedic Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4561922791,
+  "lat": 15.4867552,
+  "lon": 73.8191916,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dr. Raghuwanshi's Diagnostic Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4569291190,
+  "lat": 15.2824320,
+  "lon": 73.9629510,
+  "tags": {
+    "amenity": "school",
+    "name": "Bloomz international school",
+    "name:en": "Bloomz international school"
+  }
+},
+{
+  "type": "node",
+  "id": 4583479490,
+  "lat": 15.2124666,
+  "lon": 73.9760368,
+  "tags": {
+    "amenity": "school",
+    "name": "St. Mary's of the Angels High School"
+  }
+},
+{
+  "type": "node",
+  "id": 4591962377,
+  "lat": 15.2781211,
+  "lon": 73.9266639,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Savia C. Rodrigues (Dietician)"
+  }
+},
+{
+  "type": "node",
+  "id": 4592271414,
+  "lat": 15.2785021,
+  "lon": 73.9307183,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "physiotherapist",
+    "name": "Anuja's Physiotherapy Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4592271424,
+  "lat": 15.2787061,
+  "lon": 73.9326073,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Vaz Dental Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4642152275,
+  "lat": 15.2741975,
+  "lon": 73.9517088,
+  "tags": {
+    "amenity": "college",
+    "internet_access": "wlan",
+    "name": "Damodar College of Commerce & Economics"
+  }
+},
+{
+  "type": "node",
+  "id": 4642152286,
+  "lat": 15.2743761,
+  "lon": 73.9513359,
+  "tags": {
+    "amenity": "college",
+    "name": "Kare Law College",
+    "wikidata": "Q18125245",
+    "wikipedia": "en:Govind Ramnath Kare College of Law"
+  }
+},
+{
+  "type": "node",
+  "id": 4692614790,
+  "lat": 15.5457838,
+  "lon": 73.8044118,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Healthy healing",
+    "name:en": "Healthy healing"
+  }
+},
+{
+  "type": "node",
+  "id": 4713044890,
+  "lat": 15.2786238,
+  "lon": 73.9296815,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Graceland",
+    "name:en": "Graceland"
+  }
+},
+{
+  "type": "node",
+  "id": 4747030329,
+  "lat": 15.4852675,
+  "lon": 73.8117423,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Pretty Smile Dental Clinic",
+    "name:en": "Pretty Smile Dental Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4747030330,
+  "lat": 15.2784546,
+  "lon": 73.9267285,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Prudential dental clinic",
+    "name:en": "Prudential dental clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4759414843,
+  "lat": 15.5325773,
+  "lon": 73.7642589,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Ayurveda",
+    "name:en": "Ayurveda"
+  }
+},
+{
+  "type": "node",
+  "id": 4761463224,
+  "lat": 15.2828611,
+  "lon": 73.9784596,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Health oasis",
+    "name:en": "Health oasis"
+  }
+},
+{
+  "type": "node",
+  "id": 4769714021,
+  "lat": 15.2839834,
+  "lon": 73.9582877,
+  "tags": {
+    "amenity": "hospital",
+    "name": "OHS Orthopedic Hospital for Surgery",
+    "name:en": "OHS Orthopedic Hospital for Surgery"
+  }
+},
+{
+  "type": "node",
+  "id": 4802879922,
+  "lat": 15.2810331,
+  "lon": 73.9562136,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Oorja Wellness Centre",
+    "name:en": "Oorja Wellness Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 4802880021,
+  "lat": 15.5681298,
+  "lon": 73.7524068,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Ayurclinic Goa",
+    "name:en": "Ayurclinic Goa",
+    "phone": "+91-9657353155",
+    "website": "http://www.ayurvedagoa.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4805701721,
+  "lat": 15.2842438,
+  "lon": 73.9577879,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dental Care - Dr.  Aaron Gomes",
+    "name:en": "Dental Care - Dr.  Aaron Gomes"
+  }
+},
+{
+  "type": "node",
+  "id": 4818471722,
+  "lat": 15.3925849,
+  "lon": 73.8176787,
+  "tags": {
+    "amenity": "school",
+    "name": "Ankit academy",
+    "name:en": "Ankit academy"
+  }
+},
+{
+  "type": "node",
+  "id": 4895112921,
+  "lat": 15.3995635,
+  "lon": 73.8224124,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Seems homeopathic clinic",
+    "name:en": "Seems homeopathic clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4895114326,
+  "lat": 15.3978668,
+  "lon": 73.8038749,
+  "tags": {
+    "amenity": "school",
+    "isced:level": "1;2",
+    "name": "Our Lady of Desterro School"
+  }
+},
+{
+  "type": "node",
+  "id": 5001786108,
+  "lat": 15.5266960,
+  "lon": 73.7654298,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dental clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 5001789214,
+  "lat": 15.5271956,
+  "lon": 73.7657267,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Eye clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 5001801884,
+  "lat": 15.5319533,
+  "lon": 73.7643528,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Smile factory"
+  }
+},
+{
+  "type": "node",
+  "id": 5178838363,
+  "lat": 15.5165208,
+  "lon": 73.7678369,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Патанджали"
+  }
+},
+{
+  "type": "node",
+  "id": 5260311523,
+  "lat": 15.5437234,
+  "lon": 73.7722516,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Dharwadkar Nursing Home"
+  }
+},
+{
+  "type": "node",
+  "id": 5279901413,
+  "lat": 15.4983379,
+  "lon": 73.8316409,
+  "tags": {
+    "amenity": "bar",
+    "check_date": "2023-10-14",
+    "name": "Joseph's Bar",
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 5285397928,
+  "lat": 15.2807019,
+  "lon": 73.9613761,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Aster hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5312135724,
+  "lat": 15.5275534,
+  "lon": 73.8263765,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Smiles dental clinic (Doctor Savionne de Souza)"
+  }
+},
+{
+  "type": "node",
+  "id": 5399124847,
+  "lat": 15.5437117,
+  "lon": 73.7729389,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Near St.Alex Church, Naika-Vaddo,Dongarpur, Calangute",
+    "addr:postcode": "403516",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "fax": "2275972",
+    "name": "Dharwadkar Nursing Home",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 5435620226,
+  "lat": 15.3906545,
+  "lon": 73.8357744,
+  "tags": {
+    "amenity": "school",
+    "name": "Navy Children School"
+  }
+},
+{
+  "type": "node",
+  "id": 5435635422,
+  "lat": 15.3974153,
+  "lon": 73.8294927,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Vadem",
+    "addr:postcode": "403803",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Pai Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 5440653021,
+  "lat": 15.2281811,
+  "lon": 73.9449750,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Gloria clinic, Dr. M.S.D. Prakash",
+    "name:ru": "Глория клиника, доктор Пракаш",
+    "phone": "+91 99232 69472"
+  }
+},
+{
+  "type": "node",
+  "id": 5474491221,
+  "lat": 15.2621730,
+  "lon": 73.9639761,
+  "tags": {
+    "amenity": "school",
+    "name": "POSH English High School"
+  }
+},
+{
+  "type": "node",
+  "id": 5710210297,
+  "lat": 15.3139060,
+  "lon": 73.9127504,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 5820474186,
+  "lat": 15.4391667,
+  "lon": 73.9765719,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 5867357359,
+  "lat": 15.4394777,
+  "lon": 73.9765196,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 5867357360,
+  "lat": 15.4482615,
+  "lon": 73.9719236,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 5868813526,
+  "lat": 15.3903645,
+  "lon": 73.9963301,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 5868813542,
+  "lat": 15.5918189,
+  "lon": 73.8081507,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 5963896785,
+  "lat": 15.5195245,
+  "lon": 73.8289866,
+  "tags": {
+    "addr:city": "porvorim,Goa",
+    "addr:housenumber": "A3 Hilltop Apts",
+    "addr:postcode": "403521",
+    "addr:street": "SH-66 Highway,Near Gauri Petrol Pump",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Vedayurved Bhavan"
+  }
+},
+{
+  "type": "node",
+  "id": 5963900720,
+  "lat": 15.5194613,
+  "lon": 73.8289188,
+  "tags": {
+    "addr:city": "porvorim,Goa",
+    "addr:housenumber": "A3 Hilltop apts",
+    "addr:postcode": "403521",
+    "addr:street": "SH 66",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Archis Ayurved"
+  }
+},
+{
+  "type": "node",
+  "id": 6065760086,
+  "lat": 15.2911049,
+  "lon": 74.0067116,
+  "tags": {
+    "addr:postcode": "403709",
+    "addr:street": "Maina",
+    "amenity": "school",
+    "name": "St . Rita’s High School",
+    "opening_hours": "Mo-Sa 08:00-13:45"
+  }
+},
+{
+  "type": "node",
+  "id": 6150951785,
+  "lat": 15.2758959,
+  "lon": 73.9592747,
+  "tags": {
+    "amenity": "school",
+    "name": "English medium"
+  }
+},
+{
+  "type": "node",
+  "id": 6233171288,
+  "lat": 15.2046702,
+  "lon": 73.9383588,
+  "tags": {
+    "amenity": "bus_station"
+  }
+},
+{
+  "type": "node",
+  "id": 6244245685,
+  "lat": 15.2066958,
+  "lon": 73.9504861,
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Наша Кармона"
+  }
+},
+{
+  "type": "node",
+  "id": 6336983185,
+  "lat": 15.2787221,
+  "lon": 73.9233908,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Kukki care polyclinic"
+  }
+},
+{
+  "type": "node",
+  "id": 6908213043,
+  "lat": 15.4006696,
+  "lon": 74.0129869,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Flat No A 1, Abhinav Cooperative Housing Society, Ganga Nagar, Curti",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Juwarkars Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6908213048,
+  "lat": 15.4049816,
+  "lon": 74.0043756,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Radhakrishna Apartment, Near Maruti Temple",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "fax": "9422018732",
+    "name": "Sushrusha Nursing Home Goa",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6908254073,
+  "lat": 15.4905205,
+  "lon": 73.8324085,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Jai Ram Complex, A-1, Nevgi Nagar Rua De Ourem Malaviya Nagar",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Ghanshyam Govind Kamat Memorial Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6908262655,
+  "lat": 15.3967701,
+  "lon": 73.8128230,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Suran Bandekar Blulding, Swatantra Path",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Raj Tara Clinic",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6908262660,
+  "lat": 15.2746777,
+  "lon": 73.9552577,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Is Floor, Vasant Arcade, Near Popular High School",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Sinai Clinic and Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6908308851,
+  "lat": 15.2738860,
+  "lon": 73.9624540,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Sapana Valey, Pajifond",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Adarsh Family Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6908331628,
+  "lat": 15.3939333,
+  "lon": 73.8068752,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Mapsekar Bldg",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sanjeevani Hospital, South Goa",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497496,
+  "lat": 15.3921379,
+  "lon": 73.8119627,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Patrong",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Parulekar Nursing Home Medical-Surgical Maternity",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497503,
+  "lat": 15.3965632,
+  "lon": 73.8085328,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Khalap Mansion",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Talauliker Nursing Home",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497514,
+  "lat": 15.3980773,
+  "lon": 73.8146925,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Fr. Joseph Vaz Road",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Sri Damodar Hospital, South Goa",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497515,
+  "lat": 15.4031766,
+  "lon": 74.0049919,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Warkhande",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Savaikar Nursing Home",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497534,
+  "lat": 15.5944141,
+  "lon": 73.8116459,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Dattawadi",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Bhagyoday Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497539,
+  "lat": 15.3975782,
+  "lon": 74.0027234,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "North Goa",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Usgaonkers Children Hospital and iNICU",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497545,
+  "lat": 15.3762147,
+  "lon": 73.9270898,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "First Gate, Verna Industrial Estate",
+    "addr:postcode": "403722",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "fax": "26966167",
+    "healthcare": "hospital",
+    "name": "Chikitsa Hospital - Verna",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497550,
+  "lat": 15.4801333,
+  "lon": 73.8144089,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "390A, Indira Smruti, Tonca, C/O Raikar Nursing Home",
+    "addr:postcode": "403002",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Indira Smruti Raikar Nursing Home",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497555,
+  "lat": 15.4123323,
+  "lon": 74.0088274,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Haveli Curti, Opp Electricity Dept",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Navjeevan Nursing Home, North Goa",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497564,
+  "lat": 15.4885211,
+  "lon": 73.8154247,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Next To Bal Bhavan, Opposite Parade Grounds, Campel",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Campal Clinic",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497565,
+  "lat": 15.6072918,
+  "lon": 73.9311242,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Hno 2851, Sankalp Gardens, Opp Raksha Restaurant On Mapusa Bicholim Highway",
+    "addr:postcode": "403504",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Mahatme Nursing Home - Bicholim",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497580,
+  "lat": 15.4905935,
+  "lon": 73.8325607,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "B-1, 1st Floor, Jairam Complex, Nevgi Nagar",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Kaisare Eye And Dental Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909497581,
+  "lat": 15.5882164,
+  "lon": 73.9444055,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Bicholim City",
+    "addr:postcode": "403504",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr Caeiros Bichollm Polyclinic",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909502799,
+  "lat": 15.3885854,
+  "lon": 73.8491146,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "H No. 179D, Alto- Dabolim",
+    "addr:postcode": "403711",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Parulekars Eye- Site (Superspeciality Eye Hospital)",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6909502804,
+  "lat": 15.2868533,
+  "lon": 73.9774074,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Las Palmas Housing Estate, Gogol",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Trimurti General Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 6998054286,
+  "lat": 15.2764441,
+  "lon": 73.9583926,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Alcoholics Anonymous"
+  }
+},
+{
+  "type": "node",
+  "id": 7104096248,
+  "lat": 15.4002930,
+  "lon": 73.8323820,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Mormugao",
+    "amenity": "hospital",
+    "name": "Cottage Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188373,
+  "lat": 15.5865514,
+  "lon": 73.9487511,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Bicholim",
+    "addr:postcode": "403504",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Srujan Polyclinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188374,
+  "lat": 15.5411381,
+  "lon": 73.8135256,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Porvorim, Sangolda",
+    "addr:postcode": "403501",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Kurias Earth Ayurveda Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188376,
+  "lat": 15.5134170,
+  "lon": 73.8376640,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Alto-Porvorim, Bardez",
+    "addr:postcode": "403521",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Poonam's Child & Newborn Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188377,
+  "lat": 15.5402406,
+  "lon": 73.8193706,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Porvorim, Sangolda",
+    "addr:postcode": "403501",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Bhale Rao's Ortheopedic Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188379,
+  "lat": 15.5873940,
+  "lon": 73.9497060,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Bandarwada, Bicholim",
+    "addr:postcode": "403504",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr.Sawant's Ayurvedic Panchakarma Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188381,
+  "lat": 15.5308760,
+  "lon": 73.8246410,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Alto Porvorim, Porvorim",
+    "addr:postcode": "403521",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Chawla's Pet Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188384,
+  "lat": 15.5920720,
+  "lon": 73.8089840,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Chemps, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Ankur Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188385,
+  "lat": 15.5643209,
+  "lon": 74.0096670,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Desai Nagar, Casabe De Sanquelim",
+    "addr:postcode": "403505",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Pranay Budkule Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188389,
+  "lat": 15.5481908,
+  "lon": 73.8782390,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Near, St Bartholomew Church Road, Chorao",
+    "addr:postcode": "403523",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Suyog Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188391,
+  "lat": 15.5446823,
+  "lon": 73.7637688,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Calangute - Anjuna Road, Calangute",
+    "addr:postcode": "403516",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Mathew Braganza Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188395,
+  "lat": 15.5762190,
+  "lon": 73.7627742,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Simwaddo, Arpora",
+    "addr:postcode": "403510",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Diksha's Homeopathic Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188396,
+  "lat": 15.6446060,
+  "lon": 73.8373680,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Bardez",
+    "addr:postcode": "403513",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Shri Keshav Memorial Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188397,
+  "lat": 15.5916256,
+  "lon": 73.8122959,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Duler Ground Road, Dangui Colony, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Mapusa Clinic and Research Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188401,
+  "lat": 15.5866783,
+  "lon": 73.9540296,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Borden, Bicholim",
+    "addr:postcode": "403504",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Ayushyaman Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188402,
+  "lat": 15.5513443,
+  "lon": 73.7656888,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Near Mira Hotel, Umtavaddo, Calangute",
+    "addr:postcode": "403516",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Yashraj Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188405,
+  "lat": 15.5315307,
+  "lon": 73.8273826,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Porvorim, Penha de Franca",
+    "addr:postcode": "403501",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Prabhu Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188410,
+  "lat": 15.5920500,
+  "lon": 73.8089880,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Chemps, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Verlekar Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188411,
+  "lat": 15.5694164,
+  "lon": 73.8066968,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Guirim",
+    "addr:postcode": "403510",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Marwahi Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188415,
+  "lat": 15.5616184,
+  "lon": 74.0155411,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Pai Colony, Desai Nagar, Sanquelim",
+    "addr:postcode": "403505",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Manguirish Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188416,
+  "lat": 15.6316940,
+  "lon": 73.7758310,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Oxel,",
+    "addr:postcode": "403517",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Thera Nirvana Integrated Medical And Wellness Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188417,
+  "lat": 15.4888507,
+  "lon": 73.8563398,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Merces Chimbel Road, Merces, Bambolim",
+    "addr:postcode": "403006",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Rogmukti Ayurvedic Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188421,
+  "lat": 15.5911839,
+  "lon": 73.8124688,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Radhika Palyekar Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188423,
+  "lat": 15.5466300,
+  "lon": 73.8153010,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Porvorim, Penha de Franca",
+    "addr:postcode": "403501",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Prabhu Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188424,
+  "lat": 15.5335240,
+  "lon": 73.8238140,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Church Street, Porvorim, Bardez",
+    "addr:postcode": "403501",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Anil D'Silva's Multispeciality Dental Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188425,
+  "lat": 15.5760510,
+  "lon": 73.7947580,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Sateri Nagar Colony, Verla",
+    "addr:postcode": "403510",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Dr. P V Naik's Omkar Polyclinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188426,
+  "lat": 15.5138720,
+  "lon": 73.8380280,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Journalist Colony, Alto Porvorim",
+    "addr:postcode": "403521",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Amol Tilve's Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188429,
+  "lat": 15.5297062,
+  "lon": 73.8256407,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Porvorim, Penha de Franca",
+    "addr:postcode": "403501",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Chodankar Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188430,
+  "lat": 15.5250720,
+  "lon": 73.8237820,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Sangolda",
+    "addr:postcode": "403521",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Victor Eye Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188431,
+  "lat": 15.6015570,
+  "lon": 73.8154320,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Shivsagar Apartment, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Omkar Cardio-Diabetic Center",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188432,
+  "lat": 15.5874545,
+  "lon": 73.8125906,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Cosmos Centre, Morod, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Gauri's Gynaec Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188433,
+  "lat": 15.5908120,
+  "lon": 73.8158230,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Kalangutkar's Nursing Home",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188436,
+  "lat": 15.6088540,
+  "lon": 73.8123580,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Mapusa - Duler - Camurlim Road, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Bhumika Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188439,
+  "lat": 15.5920060,
+  "lon": 73.8097400,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Homeopathy clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188440,
+  "lat": 15.5920770,
+  "lon": 73.8089800,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Chemps, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Nachinolkar Ravikrishna Govind Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188443,
+  "lat": 15.5980870,
+  "lon": 73.8417930,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Moira",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Victor De Souza Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188446,
+  "lat": 15.5914190,
+  "lon": 73.9480390,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Nagzar, Bicholim",
+    "addr:postcode": "403504",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Madhav Ganesh Lele Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188447,
+  "lat": 15.4972642,
+  "lon": 73.9320712,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Carambolim, Corlim",
+    "addr:postcode": "403110",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Dhulapkar's Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188448,
+  "lat": 15.5626260,
+  "lon": 74.0111190,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Desai Nagar, Sanquelim",
+    "addr:postcode": "403505",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Sukhayu Ayurvedic Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188450,
+  "lat": 15.5884920,
+  "lon": 73.9448700,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Bicholim Road, Bicholim",
+    "addr:postcode": "403504",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Subodh Maternity Home",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188452,
+  "lat": 15.5947300,
+  "lon": 73.8087626,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Saaol Heart Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188453,
+  "lat": 15.5887969,
+  "lon": 73.9654913,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Bicholim",
+    "addr:postcode": "403529",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Bicholim Hospital",
+    "source": "Local Knowledge",
+    "wikidata": "Q4903615"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188457,
+  "lat": 15.4943092,
+  "lon": 73.9374732,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Carambolim, Corlim",
+    "addr:postcode": "403110",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Saud EMS Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188458,
+  "lat": 15.5907660,
+  "lon": 73.8162330,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Braganza Trade Centre, Rajwaddo",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Alethea Barbosa Eye Clinic and Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7671188459,
+  "lat": 15.5285800,
+  "lon": 73.8266700,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Pramila Apartments, Alto Porvorim",
+    "addr:postcode": "403521",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Acupuncture and Matrix Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448663,
+  "lat": 15.3479410,
+  "lon": 73.9344420,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Verna",
+    "addr:postcode": "403722",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Roque Ferreira's Memorial Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448665,
+  "lat": 15.3976934,
+  "lon": 74.0032777,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Raj Gallaria, Friends Colony, Durgabhat, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr.Naik's Chest & Allergy Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448669,
+  "lat": 15.3953210,
+  "lon": 74.0028600,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Friends Colony, Durgabhat, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Gauri's Homeopathic Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448670,
+  "lat": 15.5135640,
+  "lon": 73.9712220,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Gaundalim",
+    "addr:postcode": "403107",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Prajaas Arogya Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448671,
+  "lat": 15.5151878,
+  "lon": 73.9609066,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Orgao",
+    "addr:postcode": "403107",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Garge Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448672,
+  "lat": 15.4936440,
+  "lon": 73.8191620,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "De Sousa Eye Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448673,
+  "lat": 15.4028403,
+  "lon": 74.0115992,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Parvati Niwas, Upper Bazar",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Vivek G Prabhudesai Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448675,
+  "lat": 15.4982692,
+  "lon": 73.8223427,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Caetano de Albuquerque Road, Near Municipal Market, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Cutis Skin Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448676,
+  "lat": 15.4008257,
+  "lon": 74.0130689,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Main Road, Near Aiasha, Ponda, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Kakodkar Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448677,
+  "lat": 15.4934120,
+  "lon": 73.8264910,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "PE Agnelo Road, Altinho, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "CMM Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448680,
+  "lat": 15.4878862,
+  "lon": 73.8216631,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Electricity Colony, Santa Inez, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Madhavbaug Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448681,
+  "lat": 15.4008647,
+  "lon": 74.0128905,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Commerce Centre, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Omkar Polyclinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448683,
+  "lat": 15.4008782,
+  "lon": 74.0052319,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Khadpabandh, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Dev's Children Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448684,
+  "lat": 15.5003530,
+  "lon": 73.8224670,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Dayanand Bandodkar Marg, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Skin & Cosmetic Medical Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448686,
+  "lat": 15.4805870,
+  "lon": 73.8431590,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "St Cruz",
+    "addr:postcode": "403202",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Vrundavan Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448688,
+  "lat": 15.3839600,
+  "lon": 73.8740720,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Zuarinagar, Sancoale",
+    "addr:postcode": "403726",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "ESI Hospital",
+    "operator": "Employees' State Insurance",
+    "operator:short": "ESI",
+    "operator:type": "private",
+    "operator:wikidata": "Q3595726",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448689,
+  "lat": 15.3921769,
+  "lon": 73.9956555,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Santa Cruz, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr.Amit Naik Maternity Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448690,
+  "lat": 15.3955490,
+  "lon": 74.0029270,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Durgabhat, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Drishti Eye Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448693,
+  "lat": 15.4010530,
+  "lon": 74.0035850,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Khadpabandh, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Diya Skin Care Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448694,
+  "lat": 15.4961609,
+  "lon": 73.8263230,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Near Mahalaxmi Temple, Altinho, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Talaulikar Memorial Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448695,
+  "lat": 15.4982185,
+  "lon": 73.8226594,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Caetano de Albuquerque Road, Near Municipal Market, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Vaidya Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448696,
+  "lat": 15.4971280,
+  "lon": 73.8318380,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Altinho, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Sushma Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448698,
+  "lat": 15.4968865,
+  "lon": 73.8232710,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "PBox No.193, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Kedar's Maternity, Infertility & Surgical Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448699,
+  "lat": 15.3879987,
+  "lon": 73.8498258,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Dabolim",
+    "addr:postcode": "403801",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Desai Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448700,
+  "lat": 15.4007770,
+  "lon": 74.0061530,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Shanti Nagar, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Ayurvedic and Panchkarma Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448701,
+  "lat": 15.3991454,
+  "lon": 74.0125117,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Upper Bazar Road, Shanti Nagar, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Platicare hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448702,
+  "lat": 15.4060510,
+  "lon": 73.9798710,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Donshiwado, Bandoda",
+    "addr:postcode": "403404",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Dhanyatas Skin Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448703,
+  "lat": 15.4019180,
+  "lon": 74.0053980,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Kurtarkar Commercial Arcade, Kazi Waza, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Mallya's Child Care Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448704,
+  "lat": 15.4005132,
+  "lon": 74.0023005,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Khadpabandh, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Singbal Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448705,
+  "lat": 15.4016580,
+  "lon": 74.0062740,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Shanti Nagar, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Skincare Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448709,
+  "lat": 15.5002130,
+  "lon": 73.8219480,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Dayanand Bandodkar Marg, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Anupama M. Kudchadkar's Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448710,
+  "lat": 15.4904574,
+  "lon": 73.8325057,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Rua de Ourem, Neugi Nagar",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Subhash Shikre Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448711,
+  "lat": 15.4464830,
+  "lon": 73.9705600,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Mardol",
+    "addr:postcode": "403115",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Priyolkar's Surgery Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448712,
+  "lat": 15.4872909,
+  "lon": 73.8138090,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "La Campala Housing Colony, Miramar, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dempo Health Care",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448713,
+  "lat": 15.4034970,
+  "lon": 74.0090436,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Kazi Waza, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Samira Ayurvedic Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448717,
+  "lat": 15.4935751,
+  "lon": 73.8193931,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Greenland Colony, Santa Inez, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Disha Pai Vernenkar Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448718,
+  "lat": 15.4029040,
+  "lon": 74.0108840,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Bhanudeep Arcade, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Drishti Eye Hospital & Laser Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448720,
+  "lat": 15.4008466,
+  "lon": 74.0129713,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Commerce Centre, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Shirsat Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448721,
+  "lat": 15.4029612,
+  "lon": 73.9750969,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Donshiwado, Bandoda",
+    "addr:postcode": "403404",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Dhanyata's Skin Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448724,
+  "lat": 15.4049530,
+  "lon": 74.0058300,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Varkhande, Khadpabandh, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Shweta Khandeparkar's Eye Care Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448726,
+  "lat": 15.4903535,
+  "lon": 73.8330510,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Rua de Ourem, Neugi Nagar",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Kaisares Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448728,
+  "lat": 15.4774880,
+  "lon": 73.8215250,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Odlem Bhat, Taleigao",
+    "addr:postcode": "403002",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Parab's Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448730,
+  "lat": 15.5152928,
+  "lon": 73.9608754,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Orgao, Marcel, Orgao",
+    "addr:postcode": "403107",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Anandi Maternity & Nursing Home",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448733,
+  "lat": 15.3998199,
+  "lon": 74.0055238,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Shantinagar Road, Durgabhat, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Juwarkar's Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448736,
+  "lat": 15.4936480,
+  "lon": 73.8191640,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Om Urology",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448737,
+  "lat": 15.4123850,
+  "lon": 73.9887530,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Farmagudi Fort, Donshiwado, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Singbal Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448738,
+  "lat": 15.4972080,
+  "lon": 73.8336700,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Patto Centre, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Vedicure Wellness Clinics and Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448739,
+  "lat": 15.5134926,
+  "lon": 73.9712034,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Gaundalim",
+    "addr:postcode": "403107",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Jasmine Pratap Naik's Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448742,
+  "lat": 15.4050980,
+  "lon": 74.0056820,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Varkhande, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Lorraine Saldanha Physioedge Physiotherapy Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448746,
+  "lat": 15.4686252,
+  "lon": 73.8482933,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Cabesa Ward, St Cruz",
+    "addr:postcode": "403202",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Anthony Gonsalves Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448747,
+  "lat": 15.4017996,
+  "lon": 74.0054834,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Kurtarkar Commercial Arcade, Kazi Waza, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Ayusiddhi Ayurvedic Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448752,
+  "lat": 15.5140310,
+  "lon": 73.9623910,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Marcela, Deul Wada",
+    "addr:postcode": "403107",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Raikar Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448753,
+  "lat": 15.4873520,
+  "lon": 73.8123670,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Miramar, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Ajit Kamat Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448754,
+  "lat": 15.3992900,
+  "lon": 74.0085770,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Shanti Nagar, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Chodankar Ortho Care",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448756,
+  "lat": 15.4030210,
+  "lon": 74.0052240,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Kazi Waza, Ponda",
+    "addr:postcode": "403401",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Priolkar Nursing Home",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7672448757,
+  "lat": 15.4997220,
+  "lon": 73.8229890,
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Panjim Market, Panaji",
+    "addr:postcode": "403001",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Noble Super Speciality Eye Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260337,
+  "lat": 15.2823890,
+  "lon": 73.9588000,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Grebelo Road, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Holy Spirit Nursing Home",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260345,
+  "lat": 15.2928539,
+  "lon": 73.9674910,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "SBI Housing Colony, Cupangale Society, Margao",
+    "addr:postcode": "403602",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Desai Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260346,
+  "lat": 15.3950540,
+  "lon": 73.8245860,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "New Vaddem",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Ayushyaman Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260349,
+  "lat": 15.2729424,
+  "lon": 73.9630303,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Pajifond, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Vintage Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260353,
+  "lat": 15.2748252,
+  "lon": 73.9555726,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Da Costa Road, Comba, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Harshad Kamat Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260355,
+  "lat": 15.2636320,
+  "lon": 73.9612590,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Margao",
+    "addr:postcode": "403707",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Sunshine Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260357,
+  "lat": 15.2744172,
+  "lon": 73.9551890,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Regency Plaza, Comba, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Sharmad's Advanced Urology and Laproscopy Centre",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260360,
+  "lat": 15.2916320,
+  "lon": 74.0322292,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Chirdolem, Curtorim",
+    "addr:postcode": "403709",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Baracho Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260362,
+  "lat": 15.2902980,
+  "lon": 73.9772790,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Cupangale Society, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Braganza's Maternity Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260363,
+  "lat": 15.3959776,
+  "lon": 73.8094262,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Swatantra Path, Vasco da Gama",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Vaatsalya Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260366,
+  "lat": 15.2749443,
+  "lon": 73.9555816,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Vasant Arcade, Da Costa Road, Comba, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Nilkanth Shenvi Malkarnekar",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260369,
+  "lat": 15.2801821,
+  "lon": 73.9594879,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Nehrunagar, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Arcanjo Menezes Nursing Home",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260371,
+  "lat": 15.2880536,
+  "lon": 73.9825275,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Mutt Road, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Kamakshi Ayra Wellness Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260374,
+  "lat": 15.3995724,
+  "lon": 73.8222011,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Filipe Mansion, Vasco",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Prakaash Eye Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260385,
+  "lat": 15.2721137,
+  "lon": 73.9582954,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Navelim, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Kudchadkar Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260387,
+  "lat": 15.3867800,
+  "lon": 73.8184720,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Maimollem, Vasco da Gama",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Yadav Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260389,
+  "lat": 15.3198830,
+  "lon": 74.0293140,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Shiroda",
+    "addr:postcode": "403103",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Shri Kamaxidevi Homoeopathic Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260390,
+  "lat": 15.2832055,
+  "lon": 73.9864850,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Gogol Housing Board, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Healthway Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260395,
+  "lat": 15.3993290,
+  "lon": 73.8262120,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "New Vaddem, Mormugao",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "ESI Hospital",
+    "operator": "Employees' State Insurance",
+    "operator:short": "ESI",
+    "operator:type": "private",
+    "operator:wikidata": "Q3595726",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260396,
+  "lat": 15.3968815,
+  "lon": 73.8128633,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Swatantra Path, Vaddem, New Vaddem, Vasco da Gama",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Rajtara Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260405,
+  "lat": 15.3974757,
+  "lon": 73.8141987,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "New Vaddem, Vasco da Gama",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Vandana Tanksale Maternity and Infertility Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260411,
+  "lat": 15.3980970,
+  "lon": 73.8137210,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Opposite Childrens Park, Vasco, Vaddem, New Vaddem, Mormugao",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Kamat Nursing Home",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260414,
+  "lat": 15.3982300,
+  "lon": 73.8140260,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Vasco Da Gama",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Shreejay Chikitsalaya Ayurvedic Clinic and Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260419,
+  "lat": 15.3973424,
+  "lon": 73.8105026,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Fr Jose Vaz Road, New Vaddem, Vasco da Gam",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Santhgiri Ayurveda Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260422,
+  "lat": 15.2865300,
+  "lon": 73.9806300,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Gogol, Margao",
+    "addr:postcode": "403602",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Dr. Panandikar Eye Care Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260424,
+  "lat": 15.2832226,
+  "lon": 73.9690293,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Borda, Margao",
+    "addr:postcode": "403602",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Noble Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260426,
+  "lat": 15.2926655,
+  "lon": 73.9869315,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Gogol, Margao",
+    "addr:postcode": "403602",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Madhavbaug Multidisciplinary Cardic Care Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260427,
+  "lat": 15.3970702,
+  "lon": 73.8109946,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Anand Trade Centre, Vaddem, New Vaddem, Vasco da Gama",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "name": "Auyra Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7673260428,
+  "lat": 15.3943307,
+  "lon": 73.8063580,
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Baina, Mormugao",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Vishwa Sanjeevani Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 8505863018,
+  "lat": 15.2776782,
+  "lon": 73.9580232,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Confidental"
+  }
+},
+{
+  "type": "node",
+  "id": 8520204817,
+  "lat": 15.2575202,
+  "lon": 73.9659122,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dr Piedade Fernandes Dental Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 8540437317,
+  "lat": 15.2450607,
+  "lon": 73.9275286,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Ayurvedic clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 8853901804,
+  "lat": 15.4170390,
+  "lon": 73.9054880,
+  "tags": {
+    "traffic_calming": "rumble_strip"
+  }
+},
+{
+  "type": "node",
+  "id": 8853901805,
+  "lat": 15.4164871,
+  "lon": 73.9058335,
+  "tags": {
+    "traffic_calming": "rumble_strip"
+  }
+},
+{
+  "type": "node",
+  "id": 8853901807,
+  "lat": 15.4161489,
+  "lon": 73.9060162,
+  "tags": {
+    "traffic_calming": "rumble_strip"
+  }
+},
+{
+  "type": "node",
+  "id": 9534417417,
+  "lat": 15.4879617,
+  "lon": 73.8161769,
+  "tags": {
+    "amenity": "school",
+    "name": "TB cunha government higher secondary school"
+  }
+},
+{
+  "type": "node",
+  "id": 9596927573,
+  "lat": 15.5508098,
+  "lon": 73.8156457,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sangath"
+  }
+},
+{
+  "type": "node",
+  "id": 10173011162,
+  "lat": 15.4078906,
+  "lon": 73.9060007,
+  "tags": {
+    "traffic_calming": "rumble_strip"
+  }
+},
+{
+  "type": "node",
+  "id": 10248230409,
+  "lat": 15.2553499,
+  "lon": 73.9649649,
+  "tags": {
+    "addr:postcode": "403707",
+    "addr:street": "Butica,Navelim,New Zariwaddo,Navelim,Goa",
+    "amenity": "college",
+    "name": "Rosary College of Commerce & Arts",
+    "opening_hours": "Tu-Sa,Mo 08:00-16:00",
+    "phone": "0832 270 1564",
+    "website": "http://rosarycollege.org",
+    "wikidata": "Q88781363"
+  }
+},
+{
+  "type": "node",
+  "id": 10755409067,
+  "lat": 15.4959005,
+  "lon": 73.8312126,
+  "tags": {
+    "amenity": "school",
+    "name": "Lok Chetana Primary School"
+  }
+},
+{
+  "type": "node",
+  "id": 10977316811,
+  "lat": 15.5898969,
+  "lon": 73.8114926,
+  "tags": {
+    "amenity": "school",
+    "name": "Dnyanprassarak Vidyalaya"
+  }
+},
+{
+  "type": "node",
+  "id": 11073089663,
+  "lat": 15.6159595,
+  "lon": 73.7857445,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 11073089667,
+  "lat": 15.6159909,
+  "lon": 73.7861038,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 11073089670,
+  "lat": 15.6138167,
+  "lon": 73.7697857,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 11073089679,
+  "lat": 15.6162595,
+  "lon": 73.7908392,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 11158896350,
+  "lat": 15.6215224,
+  "lon": 73.7941738,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Family Wellness Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 11204528925,
+  "lat": 15.6201057,
+  "lon": 73.7974414,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "SHC Sodiem"
+  }
+},
+{
+  "type": "node",
+  "id": 11338046957,
+  "lat": 15.5413332,
+  "lon": 73.8112926,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 11602617107,
+  "lat": 15.5909494,
+  "lon": 73.8115357,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Joao Menezes Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 11886481879,
+  "lat": 15.4153318,
+  "lon": 73.9887118,
+  "tags": {
+    "addr:postcode": "403401",
+    "amenity": "school",
+    "name": "TATA Strive Skill Development Centre",
+    "opening_hours": "Su-Fr 09:00-17:00",
+    "phone": "+919730036545",
+    "website": "https://tatastrive.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12084539221,
+  "lat": 15.5862853,
+  "lon": 73.7510726,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Anjuna Sub Health Centre",
+    "operator": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 12200760004,
+  "lat": 15.6070023,
+  "lon": 73.8296906,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12200760020,
+  "lat": 15.6109484,
+  "lon": 73.8294119,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12289652932,
+  "lat": 15.6010456,
+  "lon": 73.7616867,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12289652933,
+  "lat": 15.6011399,
+  "lon": 73.7612857,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12289652934,
+  "lat": 15.6012032,
+  "lon": 73.7614775,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12392995107,
+  "lat": 15.4079010,
+  "lon": 73.9061236,
+  "tags": {
+    "traffic_calming": "rumble_strip"
+  }
+},
+{
+  "type": "node",
+  "id": 12392995108,
+  "lat": 15.4083462,
+  "lon": 73.9061189,
+  "tags": {
+    "traffic_calming": "rumble_strip"
+  }
+},
+{
+  "type": "node",
+  "id": 12392995114,
+  "lat": 15.4080458,
+  "lon": 73.9058688,
+  "tags": {
+    "traffic_calming": "rumble_strip"
+  }
+},
+{
+  "type": "node",
+  "id": 12406552440,
+  "lat": 15.5916688,
+  "lon": 73.8080196,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Zuari Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 12495426227,
+  "lat": 15.6212720,
+  "lon": 73.7922391,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12495426268,
+  "lat": 15.6212388,
+  "lon": 73.7926087,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12543072158,
+  "lat": 15.6243398,
+  "lon": 73.7671109,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12543072176,
+  "lat": 15.6241733,
+  "lon": 73.7670549,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12546026280,
+  "lat": 15.6010664,
+  "lon": 73.8248817,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12584156804,
+  "lat": 15.5968732,
+  "lon": 73.8273078,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12586918897,
+  "lat": 15.5938726,
+  "lon": 73.8140070,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12588784611,
+  "lat": 15.4232905,
+  "lon": 73.9789313,
+  "tags": {
+    "amenity": "college",
+    "contact:facebook": "PioneersIITGoa",
+    "name": "Indian Institute of Technology Goa",
+    "website": "https://iitgoa.ac.in/",
+    "wikidata": "Q24884248",
+    "wikipedia": "mr: भारतीय तंत्रज्ञान संस्था (गोवा)"
+  }
+},
+{
+  "type": "node",
+  "id": 12594444118,
+  "lat": 15.5911671,
+  "lon": 73.8155312,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Manda’s Medicare Clinical Laboratory"
+  }
+},
+{
+  "type": "node",
+  "id": 12695806303,
+  "lat": 15.5822371,
+  "lon": 73.8219014,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Sub Health Centre Bastora"
+  }
+},
+{
+  "type": "node",
+  "id": 12747359261,
+  "lat": 15.5991288,
+  "lon": 73.8100781,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "ESI Dispensary"
+  }
+},
+{
+  "type": "node",
+  "id": 12787352481,
+  "lat": 15.4079482,
+  "lon": 73.9057790,
+  "tags": {
+    "traffic_calming": "rumble_strip"
+  }
+},
+{
+  "type": "node",
+  "id": 12802200375,
+  "lat": 15.5999749,
+  "lon": 73.8147026,
+  "tags": {
+    "amenity": "school",
+    "name": "Blooming Dale Primary School"
+  }
+},
+{
+  "type": "node",
+  "id": 12918934374,
+  "lat": 15.6246779,
+  "lon": 73.7690084,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12918934388,
+  "lat": 15.6256185,
+  "lon": 73.7688989,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12918934389,
+  "lat": 15.6249282,
+  "lon": 73.7690500,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 12918939518,
+  "lat": 15.6246236,
+  "lon": 73.7694192,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 13086410979,
+  "lat": 15.6041602,
+  "lon": 73.8197905,
+  "tags": {
+    "traffic_calming": "bump"
+  }
+},
+{
+  "type": "node",
+  "id": 13143799494,
+  "lat": 15.3946309,
+  "lon": 73.8319459,
+  "tags": {
+    "amenity": "school",
+    "name": "vidya mandir school"
+  }
+},
+{
+  "type": "node",
+  "id": 13257279378,
+  "lat": 15.6189287,
+  "lon": 73.7691704,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 13444527922,
+  "lat": 15.5499561,
+  "lon": 73.8315335,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-01-10",
+    "healthcare": "hospital",
+    "name": "Health And Wellness Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 13444527923,
+  "lat": 15.5501484,
+  "lon": 73.8317264,
+  "tags": {
+    "amenity": "school",
+    "check_date": "2026-01-10",
+    "education": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 13444610919,
+  "lat": 15.2692330,
+  "lon": 73.9542840,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 13475316301,
+  "lat": 15.4819720,
+  "lon": 73.8101819,
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "IITians PACE",
+    "opening_hours": "Mo-Sa 09:00-17:00",
+    "website": "https://iitianspace.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 13543353708,
+  "lat": 15.6023290,
+  "lon": 73.8041967,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Dr Prithvi Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 13611240501,
+  "lat": 15.4668131,
+  "lon": 73.8065407,
+  "tags": {
+    "amenity": "hospital",
+    "name": "ASG EYE Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 13766546719,
+  "lat": 15.5365685,
+  "lon": 73.8277995,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 13766546720,
+  "lat": 15.5364359,
+  "lon": 73.8275522,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 13766562338,
+  "lat": 15.5356307,
+  "lon": 73.8281156,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 13766562339,
+  "lat": 15.5363335,
+  "lon": 73.8277510,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 13766562342,
+  "lat": 15.5358813,
+  "lon": 73.8279843,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 13766562343,
+  "lat": 15.5357308,
+  "lon": 73.8278701,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 13827829156,
+  "lat": 15.5306549,
+  "lon": 73.8372695,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-05-14",
+    "healthcare": "hospital",
+    "name": "Kerkar Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 13859581283,
+  "lat": 15.5813255,
+  "lon": 73.7921511,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Sub Health Centre, Vetla Canca"
+  }
+},
+{
+  "type": "node",
+  "id": 13875674068,
+  "lat": 15.3269605,
+  "lon": 73.9387660,
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "leisure": "resort",
+    "name": "Woodbourn Resort / IIHM Institute",
+    "resort": "resort"
+  }
+},
+{
+  "type": "node",
+  "id": 13891386937,
+  "lat": 15.4957280,
+  "lon": 73.8225979,
+  "tags": {
+    "amenity": "school",
+    "name": "Government Technical High School",
+    "operator": "Directorate of Education",
+    "operator:type": "government",
+    "operator:wikidata": "Q134110847"
+  }
+},
+{
+  "type": "node",
+  "id": 13899236365,
+  "lat": 15.3760429,
+  "lon": 73.9278204,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 13900611155,
+  "lat": 15.3756244,
+  "lon": 73.8400273,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 14002389401,
+  "lat": 15.2140719,
+  "lon": 73.9714252,
+  "tags": {
+    "amenity": "clinic",
+    "name": "Sevda clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 14068313807,
+  "lat": 15.5061489,
+  "lon": 73.8259890,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Sub Health Centre"
+  }
+},
+{
+  "type": "node",
+  "id": 14080308392,
+  "lat": 15.5473868,
+  "lon": 73.7892454,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "PHC Saligao"
+  }
+},
+{
+  "type": "node",
+  "id": 14175039881,
+  "lat": 15.6035566,
+  "lon": 73.8148868,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 14196168659,
+  "lat": 15.5496038,
+  "lon": 73.8186676,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-09-19",
+    "healthcare": "hospital",
+    "healthcare:speciality": "gynaecology",
+    "name": "Pinto Rosario Hospital",
+    "operator:type": "private",
+    "start_date": "1937-03-12"
+  }
+},
+{
+  "type": "node",
+  "id": 14282932997,
+  "lat": 15.6127320,
+  "lon": 73.8287163,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 14285839463,
+  "lat": 15.5404124,
+  "lon": 73.8219730,
+  "tags": {
+    "traffic_calming": "rumble_strip"
+  }
+},
+{
+  "type": "node",
+  "id": 14320308389,
+  "lat": 15.5181235,
+  "lon": 73.8291966,
+  "tags": {
+    "traffic_calming": "hump"
+  }
+},
+{
+  "type": "node",
+  "id": 14411348401,
+  "lat": 15.2928365,
+  "lon": 73.9759942,
+  "tags": {
+    "amenity": "hospital",
+    "name": "ASG Eye Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 124552890,
+  "center": {
+    "lat": 15.3910848,
+    "lon": 73.8779358
+  },
+  "tags": {
+    "alt_name": "Birla Institute of Technology and Science, Pilani",
+    "amenity": "college",
+    "name": "BITS Pilani Goa",
+    "name:hi": "बिड़ला प्रौद्योगिकी एवं विज्ञान संस्थान, पिलानी",
+    "name:ml": "ബിർള ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ്‌ ടെക്നോളജി ആന്റ്‌ സയൻസ്‌, പിലാനി",
+    "website": "https://bits-pilani.ac.in/",
+    "wikidata": "Q13119288",
+    "wikipedia": "en:Birla Institute of Technology and Science, Pilani – Goa Campus"
+  }
+},
+{
+  "type": "way",
+  "id": 153179282,
+  "center": {
+    "lat": 15.5998095,
+    "lon": 73.8083397
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St Xaviers HSSC"
+  }
+},
+{
+  "type": "way",
+  "id": 153179486,
+  "center": {
+    "lat": 15.5994374,
+    "lon": 73.8076142
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St Xavier's College",
+    "start_date": "1963",
+    "wikidata": "Q7592172"
+  }
+},
+{
+  "type": "way",
+  "id": 209355735,
+  "center": {
+    "lat": 15.4954167,
+    "lon": 73.8367041
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Panjim KTC Bus Stand"
+  }
+},
+{
+  "type": "way",
+  "id": 260797829,
+  "center": {
+    "lat": 15.2521299,
+    "lon": 73.9336450
+  },
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "Saint Aloysius High School"
+  }
+},
+{
+  "type": "way",
+  "id": 274202665,
+  "center": {
+    "lat": 15.4637923,
+    "lon": 73.8584047
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Goa Medical College and Hospital Bambolim, Tiswadi",
+    "addr:postcode": "403202",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Tiswadi",
+    "amenity": "hospital",
+    "description": "Medical Colleges Hospital",
+    "emergency": "yes",
+    "name": "Goa Medical College Hospital",
+    "name:pt": "Escola Médico-Cirúrgica de Goa",
+    "source": "OpenGovernmentData",
+    "website": "http://www.gmc.goa.gov.in/",
+    "wikidata": "Q5575088"
+  }
+},
+{
+  "type": "way",
+  "id": 295970462,
+  "center": {
+    "lat": 15.4883471,
+    "lon": 73.8170090
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Goa College of Home Science",
+    "wikidata": "Q88781270"
+  }
+},
+{
+  "type": "way",
+  "id": 295970758,
+  "center": {
+    "lat": 15.4804737,
+    "lon": 73.8091970
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Sharada Mandir ICSE School"
+  }
+},
+{
+  "type": "way",
+  "id": 317899736,
+  "center": {
+    "lat": 15.5974858,
+    "lon": 73.7970567
+  },
+  "tags": {
+    "alt_name": "DMC College",
+    "amenity": "college",
+    "name": "Dnyanprassarak Mandal's College and Research Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 317900412,
+  "center": {
+    "lat": 15.5948184,
+    "lon": 73.7948708
+  },
+  "tags": {
+    "addr:city": "Assagao",
+    "addr:postcode": "403507",
+    "amenity": "college",
+    "contact:website": "http://aitdgoa.edu.in",
+    "name": "Agnel Institute of Technology and Design",
+    "wikidata": "Q88781249"
+  }
+},
+{
+  "type": "way",
+  "id": 318664286,
+  "center": {
+    "lat": 15.4819065,
+    "lon": 73.8101018
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Dempo Higher Secondary School"
+  }
+},
+{
+  "type": "way",
+  "id": 319403049,
+  "center": {
+    "lat": 15.4951291,
+    "lon": 73.8219346
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Goa College of Pharmacy",
+    "wikidata": "Q88781278"
+  }
+},
+{
+  "type": "way",
+  "id": 322223258,
+  "center": {
+    "lat": 15.5965555,
+    "lon": 73.7791345
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Assagoa Union High School"
+  }
+},
+{
+  "type": "way",
+  "id": 365895407,
+  "center": {
+    "lat": 15.5200463,
+    "lon": 73.7707012
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Bosio Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 373178602,
+  "center": {
+    "lat": 15.3929934,
+    "lon": 74.0056819
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Ponda",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Ponda Sub District Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 373178617,
+  "center": {
+    "lat": 15.4132846,
+    "lon": 73.9777389
+  },
+  "tags": {
+    "addr:city": "Bandora",
+    "addr:district": "ponda",
+    "addr:housenumber": "123",
+    "addr:postcode": "403401",
+    "addr:street": "iti road",
+    "amenity": "college",
+    "fixme": "name",
+    "internet_access": "yes",
+    "name": "ITI",
+    "operator": "goa government",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 377967113,
+  "center": {
+    "lat": 15.4956977,
+    "lon": 73.8261006
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mustifund School"
+  }
+},
+{
+  "type": "way",
+  "id": 427469835,
+  "center": {
+    "lat": 15.5698675,
+    "lon": 74.0267751
+  },
+  "tags": {
+    "alt_name": "GIM",
+    "amenity": "college",
+    "name": "Goa Institute of Management"
+  }
+},
+{
+  "type": "way",
+  "id": 427981857,
+  "center": {
+    "lat": 15.2111544,
+    "lon": 73.9771902
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 427983572,
+  "center": {
+    "lat": 15.2566780,
+    "lon": 73.9660381
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 427985516,
+  "center": {
+    "lat": 15.2728277,
+    "lon": 73.9570078
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Fatima Convent High School",
+    "survey:date": "2023-09-14"
+  }
+},
+{
+  "type": "way",
+  "id": 427986233,
+  "center": {
+    "lat": 15.2740192,
+    "lon": 73.9559523
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Loyola High School",
+    "survey:date": "2023-09-14",
+    "wikidata": "Q6694567"
+  }
+},
+{
+  "type": "way",
+  "id": 430756859,
+  "center": {
+    "lat": 15.3483580,
+    "lon": 73.9342487
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Verna Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 432335188,
+  "center": {
+    "lat": 15.6059423,
+    "lon": 73.8132935
+  },
+  "tags": {
+    "addr:city": "Mapusa",
+    "addr:postcode": "403507",
+    "addr:street": "Mapusa-Duler-Camurlim Road",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dr. Kolwalkar's Galaxy Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 432741109,
+  "center": {
+    "lat": 15.3789374,
+    "lon": 73.8790063
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 437932986,
+  "center": {
+    "lat": 15.2670032,
+    "lon": 73.9656332
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "E S I Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 438250749,
+  "center": {
+    "lat": 15.2878138,
+    "lon": 73.9561161
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Margao KTC Bus Stand"
+  }
+},
+{
+  "type": "way",
+  "id": 480138462,
+  "center": {
+    "lat": 15.2954249,
+    "lon": 73.9540185
+  },
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Salcete",
+    "amenity": "hospital",
+    "description": "District Hospital",
+    "name": "Distict Hospital, South Goa",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 494470264,
+  "center": {
+    "lat": 15.2568830,
+    "lon": 73.9680532
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Perpetual Succour Convent High School"
+  }
+},
+{
+  "type": "way",
+  "id": 533882237,
+  "center": {
+    "lat": 15.5165407,
+    "lon": 73.7678087
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Патанджали"
+  }
+},
+{
+  "type": "way",
+  "id": 538444637,
+  "center": {
+    "lat": 15.6005096,
+    "lon": 73.7503934
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "H No. 123/1, Zorin, Nr Anjuna Petrol Pump",
+    "addr:postcode": "403509",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "St. Anthony's Hospital And Research Centre",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 546557225,
+  "center": {
+    "lat": 15.5567528,
+    "lon": 74.0161037
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Bicholim",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "Primary Health Centre, Sanquelim",
+    "name:en": "Primary Health Centre",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 601294586,
+  "center": {
+    "lat": 15.4195092,
+    "lon": 73.9806338
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "operator": "IIT",
+    "operator:wikidata": "Q24884248"
+  }
+},
+{
+  "type": "way",
+  "id": 620136470,
+  "center": {
+    "lat": 15.5564614,
+    "lon": 74.0231093
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Chaitanya Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 620933040,
+  "center": {
+    "lat": 15.3654286,
+    "lon": 74.0212060
+  },
+  "tags": {
+    "alt_name": "K. G. Primary School",
+    "amenity": "school",
+    "building": "yes",
+    "name": "Swami Vivekanand Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 727155480,
+  "center": {
+    "lat": 15.4595073,
+    "lon": 73.8240494
+  },
+  "tags": {
+    "addr:city": "Taleigao, Goa",
+    "addr:housenumber": "Goa University",
+    "addr:postcode": "403206",
+    "addr:street": "Dr. E Borges Road",
+    "amenity": "college",
+    "name": "Goa Business School"
+  }
+},
+{
+  "type": "way",
+  "id": 779692225,
+  "center": {
+    "lat": 15.2415223,
+    "lon": 74.0198399
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St Joseph Primary School, Nispabhat",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 821536797,
+  "center": {
+    "lat": 15.5908095,
+    "lon": 73.8158051
+  },
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 837359906,
+  "center": {
+    "lat": 15.5046558,
+    "lon": 73.7947133
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Kendriya Vidyalaya INS Mandovi"
+  }
+},
+{
+  "type": "way",
+  "id": 909172157,
+  "center": {
+    "lat": 15.2741023,
+    "lon": 73.9511930
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shree Damodar Educational Campus"
+  }
+},
+{
+  "type": "way",
+  "id": 911228782,
+  "center": {
+    "lat": 15.4601696,
+    "lon": 73.8018237
+  },
+  "tags": {
+    "alt_name": "NIWS",
+    "amenity": "university",
+    "landuse": "education",
+    "name": "National Institute of Watersports",
+    "website": "https://niws.nic.in/",
+    "wikidata": "Q18128567",
+    "wikipedia": "en:National Institute of Water Sports"
+  }
+},
+{
+  "type": "way",
+  "id": 917825647,
+  "center": {
+    "lat": 15.4954224,
+    "lon": 73.9371246
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Monfort ITI"
+  }
+},
+{
+  "type": "way",
+  "id": 978828078,
+  "center": {
+    "lat": 15.4124132,
+    "lon": 73.9782254
+  },
+  "tags": {
+    "addr:city": "Bandora",
+    "addr:district": "ponda",
+    "addr:postcode": "403401",
+    "addr:street": "ITI road",
+    "amenity": "college",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "National Institute of Technology Goa",
+    "website": "https://www.nitgoa.ac.in/",
+    "wikidata": "Q6973732",
+    "wikipedia": "mr: राष्ट्रीय तंत्रज्ञान संस्था (गोवा)"
+  }
+},
+{
+  "type": "way",
+  "id": 978828082,
+  "center": {
+    "lat": 15.4064581,
+    "lon": 73.9974140
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Ponda Bus Station"
+  }
+},
+{
+  "type": "way",
+  "id": 978893681,
+  "center": {
+    "lat": 15.4689438,
+    "lon": 73.8610339
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mushtifund High School"
+  }
+},
+{
+  "type": "way",
+  "id": 978893682,
+  "center": {
+    "lat": 15.4684804,
+    "lon": 73.8606946
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "The Rosary High School"
+  }
+},
+{
+  "type": "way",
+  "id": 978893683,
+  "center": {
+    "lat": 15.4694754,
+    "lon": 73.8616494
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Dr. K.B. Hedgewar Higher secondary School"
+  }
+},
+{
+  "type": "way",
+  "id": 978893688,
+  "center": {
+    "lat": 15.4659712,
+    "lon": 73.8575010
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Goa Dental College And Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 978895943,
+  "center": {
+    "lat": 15.4221431,
+    "lon": 73.9495915
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Ponda",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "PHC, Marcaim",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 978901704,
+  "center": {
+    "lat": 15.3946483,
+    "lon": 73.8787653
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mount Litera"
+  }
+},
+{
+  "type": "way",
+  "id": 1019194659,
+  "center": {
+    "lat": 15.4557135,
+    "lon": 73.8012319
+  },
+  "tags": {
+    "amenity": "university",
+    "landuse": "education",
+    "name": "National Institute of Oceanography",
+    "website": "https://did.nio.org/",
+    "wikidata": "Q3520770",
+    "wikipedia": "en:National Institute of Oceanography, India"
+  }
+},
+{
+  "type": "way",
+  "id": 1019344277,
+  "center": {
+    "lat": 15.4601200,
+    "lon": 73.8132689
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Manipal Hospital, Dr E Boges Road, Dona Paula",
+    "addr:postcode": "403004",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "email": "mghgoa@manipalhealth.com",
+    "emergency": "yes",
+    "fax": "3048813",
+    "healthcare": "hospital",
+    "healthcare:speciality": "multispeciality",
+    "name": "Manipal Goa Cancer and General Hospital",
+    "source": "OpenGovernmentData",
+    "website": "https://www.manipalhospitals.com/goa/"
+  }
+},
+{
+  "type": "way",
+  "id": 1020120068,
+  "center": {
+    "lat": 15.5629371,
+    "lon": 73.8006324
+  },
+  "tags": {
+    "addr:street": "Monte Guirim",
+    "amenity": "school",
+    "name": "St Anthonys School"
+  }
+},
+{
+  "type": "way",
+  "id": 1020178831,
+  "center": {
+    "lat": 15.4970986,
+    "lon": 73.8212464
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Don Bosco High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1020306619,
+  "center": {
+    "lat": 15.5158846,
+    "lon": 73.9613985
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Marcela Bus Stand",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1020315938,
+  "center": {
+    "lat": 15.5778149,
+    "lon": 73.8626840
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Bardez",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "PHC, Aldona",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1020603760,
+  "center": {
+    "lat": 15.2918125,
+    "lon": 73.9690268
+  },
+  "tags": {
+    "addr:city": "Fatorda, Margao",
+    "addr:postcode": "403602",
+    "addr:street": "Murida Rd",
+    "amenity": "college",
+    "internet_access": "yes",
+    "name": "Don Bosco College Of Engineering",
+    "phone": "+91 832 274 3944",
+    "website": "https://dbcegoa.ac.in/",
+    "wikidata": "Q88781347"
+  }
+},
+{
+  "type": "way",
+  "id": 1020873222,
+  "center": {
+    "lat": 15.2251622,
+    "lon": 74.0777609
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government College of Arts Commerce and Science"
+  }
+},
+{
+  "type": "way",
+  "id": 1020893556,
+  "center": {
+    "lat": 15.4627620,
+    "lon": 73.8674027
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Military Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1043623075,
+  "center": {
+    "lat": 15.3963369,
+    "lon": 73.7928660
+  },
+  "tags": {
+    "addr:postcode": "403804",
+    "alt_name": "NCPOR",
+    "amenity": "university",
+    "name": "National Centre for Polar and Ocean Research",
+    "operator": "Department of Ocean Development",
+    "research": "antractic;ocean",
+    "wikidata": "Q3351035",
+    "wikipedia": "en:National Centre for Polar and Ocean Research"
+  }
+},
+{
+  "type": "way",
+  "id": 1043623080,
+  "center": {
+    "lat": 15.4024681,
+    "lon": 73.8026614
+  },
+  "tags": {
+    "amenity": "university",
+    "isced:level": "5;6",
+    "name": "Institute of Maritime Studies"
+  }
+},
+{
+  "type": "way",
+  "id": 1043623081,
+  "center": {
+    "lat": 15.4024151,
+    "lon": 73.8017214
+  },
+  "tags": {
+    "amenity": "college",
+    "isced:level": "4;5",
+    "name": "Industrial Training Institute"
+  }
+},
+{
+  "type": "way",
+  "id": 1153045517,
+  "center": {
+    "lat": 15.5891094,
+    "lon": 73.8100713
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "interval": "5",
+    "landuse": "commercial",
+    "name": "Mapusa KTC Bus Stand",
+    "name:ru": "Автовокзал Мапуса",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1153514195,
+  "center": {
+    "lat": 15.5938675,
+    "lon": 73.8125859
+  },
+  "tags": {
+    "alt_name": "New Goa High School",
+    "amenity": "school",
+    "name": "G.S. Amonkar Vidyamandir",
+    "start_date": "1943"
+  }
+},
+{
+  "type": "way",
+  "id": 1153514197,
+  "center": {
+    "lat": 15.5931149,
+    "lon": 73.8117377
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Britto High School",
+    "start_date": "1946",
+    "wikidata": "Q7587377"
+  }
+},
+{
+  "type": "way",
+  "id": 1153514199,
+  "center": {
+    "lat": 15.5948014,
+    "lon": 73.8050044
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Saraswat High School and College"
+  }
+},
+{
+  "type": "way",
+  "id": 1155613086,
+  "center": {
+    "lat": 15.5969195,
+    "lon": 73.8203050
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Bardez",
+    "amenity": "hospital",
+    "description": "District Hospital",
+    "name": "District Hospital, Mapusa",
+    "name:en": "District Hospital Mapusa",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1155767428,
+  "center": {
+    "lat": 15.5791687,
+    "lon": 73.7922823
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Paradise School"
+  }
+},
+{
+  "type": "way",
+  "id": 1155900307,
+  "center": {
+    "lat": 15.4862956,
+    "lon": 73.8239502
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government Polytechnic",
+    "old_name": "Escola de Industrial e Commercial",
+    "website": "https://gpp.goa.gov.in/",
+    "wikidata": "Q28153712",
+    "wikipedia": "en:Government Polytechnic, Panaji"
+  }
+},
+{
+  "type": "way",
+  "id": 1156116147,
+  "center": {
+    "lat": 15.4944512,
+    "lon": 73.8362521
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Panjim Private Bus Stand"
+  }
+},
+{
+  "type": "way",
+  "id": 1159076931,
+  "center": {
+    "lat": 15.6263097,
+    "lon": 73.8270587
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shri Ram Vidya Mandir School"
+  }
+},
+{
+  "type": "way",
+  "id": 1163318057,
+  "center": {
+    "lat": 15.5881426,
+    "lon": 73.8092624
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "landuse": "commercial",
+    "name": "New Mapusa Bus Stand",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1166324918,
+  "center": {
+    "lat": 15.3906297,
+    "lon": 73.8160014
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1166324949,
+  "center": {
+    "lat": 15.4029052,
+    "lon": 73.7907685
+  },
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Headland Sada, Mormugao",
+    "addr:postcode": "403804",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "MPT Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 1166797010,
+  "center": {
+    "lat": 15.4002298,
+    "lon": 73.8173025
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Andrews High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1166797018,
+  "center": {
+    "lat": 15.4001569,
+    "lon": 73.8208851
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Vasco KTC Bus Stand"
+  }
+},
+{
+  "type": "way",
+  "id": 1167003306,
+  "center": {
+    "lat": 15.4004575,
+    "lon": 73.8323709
+  },
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Alto Chicalim, Vasco da Gama",
+    "addr:postcode": "403802",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Government Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 1167119647,
+  "center": {
+    "lat": 15.3923752,
+    "lon": 73.8637160
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "MES College"
+  }
+},
+{
+  "type": "way",
+  "id": 1179817487,
+  "center": {
+    "lat": 15.6211809,
+    "lon": 73.7854913
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Holy Cross High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1181754430,
+  "center": {
+    "lat": 15.5912198,
+    "lon": 73.8095898
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Govt Primary Middle School Mapusa"
+  }
+},
+{
+  "type": "way",
+  "id": 1181980761,
+  "center": {
+    "lat": 15.5429860,
+    "lon": 73.8231977
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1181980763,
+  "center": {
+    "lat": 15.5433349,
+    "lon": 73.8226277
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1181980780,
+  "center": {
+    "lat": 15.5272856,
+    "lon": 73.8311639
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Vidya Prabodhini College"
+  }
+},
+{
+  "type": "way",
+  "id": 1182070518,
+  "center": {
+    "lat": 15.6049340,
+    "lon": 73.8202126
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Karaswada, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Vision Hospital Emergency And Operation Complex",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 1182070520,
+  "center": {
+    "lat": 15.6040010,
+    "lon": 73.8167846
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1182078630,
+  "center": {
+    "lat": 15.5898759,
+    "lon": 73.8166404
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "building": "hospital",
+    "name": "Urban Primary Health Centre Mapusa",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 1182078632,
+  "center": {
+    "lat": 15.5902147,
+    "lon": 73.8162860
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Holy Cross General Remanso Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1182081981,
+  "center": {
+    "lat": 15.5961539,
+    "lon": 73.8193542
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Francis Xavier High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1182204900,
+  "center": {
+    "lat": 15.6053741,
+    "lon": 73.8035483
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shree Ganesh High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1183381332,
+  "center": {
+    "lat": 15.6158143,
+    "lon": 73.7973533
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Holy Cross Corso Farm Childrens Happy Home"
+  }
+},
+{
+  "type": "way",
+  "id": 1183381336,
+  "center": {
+    "lat": 15.6150368,
+    "lon": 73.7970838
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Holy Cross Indo German Techno Centre",
+    "website": "https://iseaf.org"
+  }
+},
+{
+  "type": "way",
+  "id": 1183727061,
+  "center": {
+    "lat": 15.5592589,
+    "lon": 74.0181649
+  },
+  "tags": {
+    "amenity": "college"
+  }
+},
+{
+  "type": "way",
+  "id": 1184938174,
+  "center": {
+    "lat": 15.5884938,
+    "lon": 73.8656974
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1184938175,
+  "center": {
+    "lat": 15.5901227,
+    "lon": 73.8663653
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Thomas Boy's High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1185058821,
+  "center": {
+    "lat": 15.3940652,
+    "lon": 73.9855022
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "S.S.Samiti Higher Secondary School of Science"
+  }
+},
+{
+  "type": "way",
+  "id": 1185215949,
+  "center": {
+    "lat": 15.5264437,
+    "lon": 73.8283094
+  },
+  "tags": {
+    "amenity": "college",
+    "brand": "Institute of Hotel Management",
+    "brand:wikidata": "Q118122462",
+    "name": "Institute of Hotel Management Goa",
+    "short_name": "IHM Goa"
+  }
+},
+{
+  "type": "way",
+  "id": 1193391400,
+  "center": {
+    "lat": 15.6137503,
+    "lon": 73.7718402
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Bardez",
+    "amenity": "clinic",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "PHC, Siolim",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1193932207,
+  "center": {
+    "lat": 15.5999690,
+    "lon": 73.8111929
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Alto Duler, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Gauns Child Care Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 1203153970,
+  "center": {
+    "lat": 15.4860040,
+    "lon": 73.8545591
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Our Lady Of Merces High School",
+    "name:en": "Our Lady Of Merces High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1203921746,
+  "center": {
+    "lat": 15.6247378,
+    "lon": 73.7931147
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shree Shanta Vidyalaya"
+  }
+},
+{
+  "type": "way",
+  "id": 1204985213,
+  "center": {
+    "lat": 15.4920611,
+    "lon": 73.8907227
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "The Gera School"
+  }
+},
+{
+  "type": "way",
+  "id": 1209131046,
+  "center": {
+    "lat": 15.2793649,
+    "lon": 73.9607133
+  },
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Monte Hill, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Hospicio Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1209131078,
+  "center": {
+    "lat": 15.2796132,
+    "lon": 73.9653737
+  },
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:full": "Monte Hill, Margao",
+    "addr:postcode": "403601",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "TB Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 1209131085,
+  "center": {
+    "lat": 15.2742728,
+    "lon": 73.9535210
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shree Damodar Higher Secondary School Of Science",
+    "wikidata": "Q7503481"
+  }
+},
+{
+  "type": "way",
+  "id": 1209655354,
+  "center": {
+    "lat": 15.6040397,
+    "lon": 73.8200726
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Duler Ground Road, Dangui Colony, Mapusa",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "fax": "2256788",
+    "name": "Vision Multispeciality Hospital",
+    "source": "OpenGovernmentData",
+    "website": "https://visionhospitalgoa.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1212940758,
+  "center": {
+    "lat": 15.6252970,
+    "lon": 73.8691910
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St Ann's Blooming Buds School"
+  }
+},
+{
+  "type": "way",
+  "id": 1212978965,
+  "center": {
+    "lat": 15.6197562,
+    "lon": 73.8552233
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1219810096,
+  "center": {
+    "lat": 15.5611800,
+    "lon": 74.0099600
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Sankhali KTC Bus Stand",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1219847646,
+  "center": {
+    "lat": 15.5832478,
+    "lon": 73.9661461
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Narayan Zantye College Of Commerce"
+  }
+},
+{
+  "type": "way",
+  "id": 1219847664,
+  "center": {
+    "lat": 15.5884279,
+    "lon": 73.9497752
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Bicholim Bus Stand",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 1225709402,
+  "center": {
+    "lat": 15.2976505,
+    "lon": 73.9545724
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Presentation convent high school"
+  }
+},
+{
+  "type": "way",
+  "id": 1229582226,
+  "center": {
+    "lat": 15.6157505,
+    "lon": 73.7851412
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Woodcraft Training Centre Siolim",
+    "operator": "Directorate Of Industries And Mines"
+  }
+},
+{
+  "type": "way",
+  "id": 1267846534,
+  "center": {
+    "lat": 15.3102406,
+    "lon": 74.0015137
+  },
+  "tags": {
+    "amenity": "college",
+    "landuse": "religious",
+    "name": "Rachol Seminary",
+    "religion": "christian",
+    "wikidata": "Q7279553"
+  }
+},
+{
+  "type": "way",
+  "id": 1268416178,
+  "center": {
+    "lat": 15.5565023,
+    "lon": 73.7777056
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1304502021,
+  "center": {
+    "lat": 15.5978370,
+    "lon": 73.8372639
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "The Learning Centre - TLC",
+    "website": "https://www.thelearningcentre.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1304669921,
+  "center": {
+    "lat": 15.6016501,
+    "lon": 73.8256200
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "GPS Peddem"
+  }
+},
+{
+  "type": "way",
+  "id": 1308769825,
+  "center": {
+    "lat": 15.5773384,
+    "lon": 73.7612307
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "GPS Arpora"
+  }
+},
+{
+  "type": "way",
+  "id": 1309857943,
+  "center": {
+    "lat": 15.6045412,
+    "lon": 73.8138491
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "GPS Dhuler",
+    "start_date": "1961"
+  }
+},
+{
+  "type": "way",
+  "id": 1311186337,
+  "center": {
+    "lat": 15.5274420,
+    "lon": 73.9030096
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Our Lady Of Divar High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1311295589,
+  "center": {
+    "lat": 15.5299719,
+    "lon": 73.9035794
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Aloysius High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1312173369,
+  "center": {
+    "lat": 15.4139827,
+    "lon": 74.0083480
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Kendriya Vidyalaya Ponda"
+  }
+},
+{
+  "type": "way",
+  "id": 1315256438,
+  "center": {
+    "lat": 15.5999950,
+    "lon": 73.7657690
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "GPS"
+  }
+},
+{
+  "type": "way",
+  "id": 1318279677,
+  "center": {
+    "lat": 15.6021104,
+    "lon": 73.8300994
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Holistic Yellow School"
+  }
+},
+{
+  "type": "way",
+  "id": 1320153975,
+  "center": {
+    "lat": 15.5911268,
+    "lon": 73.8724806
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Thomas Girls High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1321464435,
+  "center": {
+    "lat": 15.5917710,
+    "lon": 73.8157909
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Mary's Convent High School",
+    "start_date": "1948"
+  }
+},
+{
+  "type": "way",
+  "id": 1323671633,
+  "center": {
+    "lat": 15.4835919,
+    "lon": 73.8233319
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "TB and Chest Disease Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1323678895,
+  "center": {
+    "lat": 15.4914923,
+    "lon": 73.8229376
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Nirmala Institute of Education"
+  }
+},
+{
+  "type": "way",
+  "id": 1323681000,
+  "center": {
+    "lat": 15.5165403,
+    "lon": 73.8351081
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Sanjay Centre For Special Education"
+  }
+},
+{
+  "type": "way",
+  "id": 1327074757,
+  "center": {
+    "lat": 15.4447868,
+    "lon": 73.8793016
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1327074790,
+  "center": {
+    "lat": 15.4405288,
+    "lon": 73.8918704
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Fr Agnel High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1327189206,
+  "center": {
+    "lat": 15.3961262,
+    "lon": 73.9073937
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "St. Joseph Vaz College"
+  }
+},
+{
+  "type": "way",
+  "id": 1327289176,
+  "center": {
+    "lat": 15.4728178,
+    "lon": 73.9081782
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Sharada Mandir School"
+  }
+},
+{
+  "type": "way",
+  "id": 1327289187,
+  "center": {
+    "lat": 15.4390188,
+    "lon": 73.8901672
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Fr. Agnel Central School"
+  }
+},
+{
+  "type": "way",
+  "id": 1338822878,
+  "center": {
+    "lat": 15.3984801,
+    "lon": 73.8110941
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Vasco Market Bus Stand"
+  }
+},
+{
+  "type": "way",
+  "id": 1340669852,
+  "center": {
+    "lat": 15.6094366,
+    "lon": 73.8274529
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Corner Stone High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1341216718,
+  "center": {
+    "lat": 15.5941766,
+    "lon": 73.8077126
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Dattaram Mantravadi Memorial High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1341474799,
+  "center": {
+    "lat": 15.5963009,
+    "lon": 73.8484759
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Xaviers High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1341474806,
+  "center": {
+    "lat": 15.5957206,
+    "lon": 73.8487463
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Xaviers Pre Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1349157753,
+  "center": {
+    "lat": 15.4912634,
+    "lon": 73.8954759
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Podar International Schoo"
+  }
+},
+{
+  "type": "way",
+  "id": 1349157758,
+  "center": {
+    "lat": 15.4907854,
+    "lon": 73.8975621
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "The Little Penguins School"
+  }
+},
+{
+  "type": "way",
+  "id": 1349180221,
+  "center": {
+    "lat": 15.4935278,
+    "lon": 73.9167693
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Goa College of Agriculture",
+    "website": "https://goacollegeofagriculture.edu.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1349188907,
+  "center": {
+    "lat": 15.4856998,
+    "lon": 73.9108806
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Ella Village",
+    "addr:postcode": "403402",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Healthway Hospitals",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 1349188933,
+  "center": {
+    "lat": 15.4878969,
+    "lon": 73.9069967
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Sunshine Worldwide School"
+  }
+},
+{
+  "type": "way",
+  "id": 1349280560,
+  "center": {
+    "lat": 15.4976996,
+    "lon": 73.9054276
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Xavier's Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 1349824973,
+  "center": {
+    "lat": 15.5411798,
+    "lon": 73.7681038
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1349824981,
+  "center": {
+    "lat": 15.5375554,
+    "lon": 73.7628521
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Joseph's High School & Boys' Home"
+  }
+},
+{
+  "type": "way",
+  "id": 1349834748,
+  "center": {
+    "lat": 15.5460363,
+    "lon": 73.7586276
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Calangute Beach"
+  }
+},
+{
+  "type": "way",
+  "id": 1349834755,
+  "center": {
+    "lat": 15.5386072,
+    "lon": 73.7652232
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Little Flower of Jesus High School",
+    "wikidata": "Q6650066"
+  }
+},
+{
+  "type": "way",
+  "id": 1349836753,
+  "center": {
+    "lat": 15.5149219,
+    "lon": 73.7679630
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Bardez",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "Primary Health Centre, Candolim",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1350830843,
+  "center": {
+    "lat": 15.5914309,
+    "lon": 73.8199294
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Divine Mercy English Medium High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1350830846,
+  "center": {
+    "lat": 15.5922624,
+    "lon": 73.8196989
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Divine Mercy English Medium School"
+  }
+},
+{
+  "type": "way",
+  "id": 1352333614,
+  "center": {
+    "lat": 15.5189935,
+    "lon": 73.8302949
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Porvorim English Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1352342657,
+  "center": {
+    "lat": 15.4144619,
+    "lon": 73.9888492
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Ponda Educational Society College"
+  }
+},
+{
+  "type": "way",
+  "id": 1352342658,
+  "center": {
+    "lat": 15.4073386,
+    "lon": 73.9930978
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "G.V.M's SNJA Higher Secondary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1355622211,
+  "center": {
+    "lat": 15.5974029,
+    "lon": 73.8197973
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Mapusa Government ITI"
+  }
+},
+{
+  "type": "way",
+  "id": 1356312707,
+  "center": {
+    "lat": 15.5413202,
+    "lon": 73.8227470
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Alto-Porvorim",
+    "addr:postcode": "403521",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Jesus, Mary and Joseph (JMJ) Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1356611388,
+  "center": {
+    "lat": 15.5161215,
+    "lon": 73.8360388
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1356611416,
+  "center": {
+    "lat": 15.5137408,
+    "lon": 73.8362292
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Kids Kingdom International School"
+  }
+},
+{
+  "type": "way",
+  "id": 1356611447,
+  "center": {
+    "lat": 15.5266217,
+    "lon": 73.8339586
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "E - Type Govt. Qtrs. E-1-4",
+    "addr:postcode": "403501",
+    "addr:state": "Goa",
+    "addr:street": "Porvorim",
+    "addr:subdistrict": "Bardez",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "PHC, Porvorim",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1356632730,
+  "center": {
+    "lat": 15.5244105,
+    "lon": 73.8243578
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1356632758,
+  "center": {
+    "lat": 15.5393307,
+    "lon": 73.8247856
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Young Achievers Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1358126842,
+  "center": {
+    "lat": 15.4553904,
+    "lon": 73.8645906
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Institute of Nursing Education - Bambolim"
+  }
+},
+{
+  "type": "way",
+  "id": 1358692435,
+  "center": {
+    "lat": 15.5223210,
+    "lon": 73.9573779
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1358692483,
+  "center": {
+    "lat": 15.5216471,
+    "lon": 73.9577182
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government College of Arts, Science and Commerce",
+    "wikidata": "Q5588734"
+  }
+},
+{
+  "type": "way",
+  "id": 1359493767,
+  "center": {
+    "lat": 15.5899379,
+    "lon": 73.8167302
+  },
+  "tags": {
+    "alt_name": "Asilo Hospital",
+    "amenity": "college",
+    "name": "State Institute Of Health And Family Welfare And College Of Physiotherapy",
+    "old_name": "Asilo de Nossa Senhora dos Milagres",
+    "start_date": "1875-11-06"
+  }
+},
+{
+  "type": "way",
+  "id": 1359518199,
+  "center": {
+    "lat": 15.5918689,
+    "lon": 73.8123652
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Balermino Frias Road, Mapusa, Opp St. Birtoo School",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "clinic",
+    "fax": "2263304",
+    "healthcare": "clinic",
+    "landuse": "commercial",
+    "name": "Dr Milind Colvalcar’s Mapusa Clinic",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1359775598,
+  "center": {
+    "lat": 15.5944476,
+    "lon": 73.8102856
+  },
+  "tags": {
+    "amenity": "clinic",
+    "name": "Dr. Kenkre Surgical and Maternity Home"
+  }
+},
+{
+  "type": "way",
+  "id": 1360496169,
+  "center": {
+    "lat": 15.5911271,
+    "lon": 73.8152999
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Janata High School",
+    "start_date": "1964"
+  }
+},
+{
+  "type": "way",
+  "id": 1360542275,
+  "center": {
+    "lat": 15.5915292,
+    "lon": 73.8148437
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Near , Alankar Cinema",
+    "addr:postcode": "403507",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "name": "Dr. Olavo Ribeiro Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1360568033,
+  "center": {
+    "lat": 15.5256614,
+    "lon": 73.8298104
+  },
+  "tags": {
+    "amenity": "school",
+    "check_date": "2026-03-14",
+    "education": "school",
+    "name": "PM Shri Govt High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1360625945,
+  "center": {
+    "lat": 15.5419568,
+    "lon": 73.7768329
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Vidya Niketan School"
+  }
+},
+{
+  "type": "way",
+  "id": 1360625970,
+  "center": {
+    "lat": 15.5404614,
+    "lon": 73.7914525
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Lourdes Convent High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1360661022,
+  "center": {
+    "lat": 15.6036470,
+    "lon": 73.8241743
+  },
+  "tags": {
+    "addr:city": "Mapusa",
+    "addr:street": "NH 17 A, By-pass Karaswada",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "Vrundavan Shalby Hospital",
+    "phone": "+91 832 6713535",
+    "source": "http://www.vrundavanshalby.com/",
+    "website": "http://www.vrundavanshalby.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1361430115,
+  "center": {
+    "lat": 15.5282905,
+    "lon": 73.7649929
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Dr. Dukle's Hospital & Research Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1361607518,
+  "center": {
+    "lat": 15.6201533,
+    "lon": 73.8940521
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St Clara's High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1362012767,
+  "center": {
+    "lat": 15.6188476,
+    "lon": 73.9012810
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Assonora Bus Stand"
+  }
+},
+{
+  "type": "way",
+  "id": 1362584123,
+  "center": {
+    "lat": 15.4731720,
+    "lon": 74.0577543
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1363260661,
+  "center": {
+    "lat": 15.5924095,
+    "lon": 73.8145819
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Mary’s Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1364452159,
+  "center": {
+    "lat": 15.4524044,
+    "lon": 73.8608402
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Institute of Psychiatry and Human Behaviour (IPHB)",
+    "website": "https://iphb.goa.gov.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1365976846,
+  "center": {
+    "lat": 15.3291561,
+    "lon": 73.9340266
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Agnel Polytechnic"
+  }
+},
+{
+  "type": "way",
+  "id": 1365976851,
+  "center": {
+    "lat": 15.3108874,
+    "lon": 73.9455628
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Carmel college",
+    "name:en": "Carmel college"
+  }
+},
+{
+  "type": "way",
+  "id": 1365976863,
+  "center": {
+    "lat": 15.3068361,
+    "lon": 73.9643410
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "V M Salgaocar Institute of International Hospitality Education"
+  }
+},
+{
+  "type": "way",
+  "id": 1365976871,
+  "center": {
+    "lat": 15.3155853,
+    "lon": 73.9631555
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Bloomz International School"
+  }
+},
+{
+  "type": "way",
+  "id": 1366151588,
+  "center": {
+    "lat": 15.4203045,
+    "lon": 73.9800144
+  },
+  "tags": {
+    "alt_name": "Goa Engineering College",
+    "amenity": "college",
+    "name": "Goa College of Engineering",
+    "short_name": "GEC",
+    "website": "http://www.gec.ac.in/",
+    "wikidata": "Q15221778",
+    "wikimedia_commons": "Category:Goa Engineering College",
+    "wikipedia": "en:Goa Engineering College"
+  }
+},
+{
+  "type": "way",
+  "id": 1368011886,
+  "center": {
+    "lat": 15.5925455,
+    "lon": 73.7982096
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Joedells Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1379875436,
+  "center": {
+    "lat": 15.2915589,
+    "lon": 73.9880625
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Manovikas"
+  }
+},
+{
+  "type": "way",
+  "id": 1379889531,
+  "center": {
+    "lat": 15.4750228,
+    "lon": 73.8210829
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Santo Minguel High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1381159791,
+  "center": {
+    "lat": 15.5732312,
+    "lon": 73.8046939
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Government Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1381159795,
+  "center": {
+    "lat": 15.5735136,
+    "lon": 73.8046939
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Government High School Namoshi Gurim"
+  }
+},
+{
+  "type": "way",
+  "id": 1381466407,
+  "center": {
+    "lat": 15.6452814,
+    "lon": 73.9398632
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1381691138,
+  "center": {
+    "lat": 15.4008032,
+    "lon": 74.0031305
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "GVM's Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1381691139,
+  "center": {
+    "lat": 15.4010394,
+    "lon": 74.0027329
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1381691140,
+  "center": {
+    "lat": 15.4014777,
+    "lon": 74.0023116
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Almeida High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1381691141,
+  "center": {
+    "lat": 15.4007123,
+    "lon": 74.0040940
+  },
+  "tags": {
+    "amenity": "bus_station"
+  }
+},
+{
+  "type": "way",
+  "id": 1381915076,
+  "center": {
+    "lat": 15.4678469,
+    "lon": 73.8604295
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Anjuman Nurul Islam High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1381915092,
+  "center": {
+    "lat": 15.4622488,
+    "lon": 73.8549807
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Super Speciality Block Goa Medical College"
+  }
+},
+{
+  "type": "way",
+  "id": 1381915095,
+  "center": {
+    "lat": 15.4662014,
+    "lon": 73.8632619
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "Pediatrics Neuro Rehabilitation Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1381915116,
+  "center": {
+    "lat": 15.4706561,
+    "lon": 73.8614952
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Srinivassa Sinai Dempo College Of Commerce and Economics",
+    "website": "https://dempocollege.edu.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1381915117,
+  "center": {
+    "lat": 15.4700441,
+    "lon": 73.8623256
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Vasantrao Dempo Higher Secondary School Of Science, Commerce and Arts",
+    "website": "https://www.vdhssgoa.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1381915139,
+  "center": {
+    "lat": 15.4756937,
+    "lon": 73.8443524
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1382488722,
+  "center": {
+    "lat": 15.4908487,
+    "lon": 73.8278326
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:full": "Nerul, Panaji",
+    "addr:postcode": "403114",
+    "addr:state": "Goa",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Healthway Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 1383090451,
+  "center": {
+    "lat": 15.5815918,
+    "lon": 73.9386212
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Polytechnic"
+  }
+},
+{
+  "type": "way",
+  "id": 1383298906,
+  "center": {
+    "lat": 15.4836448,
+    "lon": 73.9345188
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1383724613,
+  "center": {
+    "lat": 15.5301459,
+    "lon": 74.0711469
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1383724637,
+  "center": {
+    "lat": 15.5460534,
+    "lon": 74.0521029
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Honda Bus Stand"
+  }
+},
+{
+  "type": "way",
+  "id": 1408547623,
+  "center": {
+    "lat": 15.3213671,
+    "lon": 74.0206915
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shree Rayeshwar Institute of Engineering & Information Technology"
+  }
+},
+{
+  "type": "way",
+  "id": 1408547624,
+  "center": {
+    "lat": 15.3253535,
+    "lon": 74.0218851
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Ponda",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "Primary Health Centre, Shiroda",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1408873950,
+  "center": {
+    "lat": 15.2732947,
+    "lon": 74.0056644
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "King School",
+    "wikidata": "Q16954688",
+    "wikipedia": "en:The King's School, Goa"
+  }
+},
+{
+  "type": "way",
+  "id": 1409119932,
+  "center": {
+    "lat": 15.6298148,
+    "lon": 73.7610787
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "GPS Siolim"
+  }
+},
+{
+  "type": "way",
+  "id": 1409119934,
+  "center": {
+    "lat": 15.6218960,
+    "lon": 73.7687887
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St. Francis Xavier School"
+  }
+},
+{
+  "type": "way",
+  "id": 1409419305,
+  "center": {
+    "lat": 15.5368487,
+    "lon": 73.9495674
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1410977916,
+  "center": {
+    "lat": 15.4582738,
+    "lon": 73.8242623
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Manohar Parrikar School of Law, Governance & Public Policy"
+  }
+},
+{
+  "type": "way",
+  "id": 1411085624,
+  "center": {
+    "lat": 15.4557385,
+    "lon": 73.8270536
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Don Bosco School"
+  }
+},
+{
+  "type": "way",
+  "id": 1411087489,
+  "center": {
+    "lat": 15.4609046,
+    "lon": 73.8071877
+  },
+  "tags": {
+    "addr:street": "H No 654, Dona Paula, Dona Paula, Goa, 403004, India",
+    "amenity": "school",
+    "name": "Our Lady of The Rosary High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1412110596,
+  "center": {
+    "lat": 15.4409744,
+    "lon": 73.8870241
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1412112435,
+  "center": {
+    "lat": 15.4398805,
+    "lon": 73.8932135
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Fr Agn College Of Arts"
+  }
+},
+{
+  "type": "way",
+  "id": 1413192806,
+  "center": {
+    "lat": 15.6225292,
+    "lon": 73.7646211
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Sri Vasant Vidyalay"
+  }
+},
+{
+  "type": "way",
+  "id": 1423067846,
+  "center": {
+    "lat": 15.5232773,
+    "lon": 73.8480484
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1423085350,
+  "center": {
+    "lat": 15.5068737,
+    "lon": 73.8091672
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1423085351,
+  "center": {
+    "lat": 15.5061901,
+    "lon": 73.8079051
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1423091949,
+  "center": {
+    "lat": 15.5081978,
+    "lon": 73.7865119
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1423486075,
+  "center": {
+    "lat": 15.5619266,
+    "lon": 73.7715505
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "St Joseph's High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1424542790,
+  "center": {
+    "lat": 15.5297933,
+    "lon": 73.8272992
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "IGNOU Panaji Regional Centre"
+  }
+},
+{
+  "type": "way",
+  "id": 1424543118,
+  "center": {
+    "lat": 15.5299797,
+    "lon": 73.8262882
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Stellar Academy"
+  }
+},
+{
+  "type": "way",
+  "id": 1424991473,
+  "center": {
+    "lat": 15.2743628,
+    "lon": 73.9558837
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Popular High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1428001859,
+  "center": {
+    "lat": 15.4967173,
+    "lon": 73.8317373
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Mary Immaculate Girls' High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1428214018,
+  "center": {
+    "lat": 15.4872765,
+    "lon": 73.8289551
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Government ITI"
+  }
+},
+{
+  "type": "way",
+  "id": 1428214027,
+  "center": {
+    "lat": 15.4854139,
+    "lon": 73.8271393
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Goa College of Music"
+  }
+},
+{
+  "type": "way",
+  "id": 1428214037,
+  "center": {
+    "lat": 15.4836670,
+    "lon": 73.8252523
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Goa College Of Art",
+    "website": "https://goacollegeofart.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1430148005,
+  "center": {
+    "lat": 15.3351234,
+    "lon": 74.0706685
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1430148007,
+  "center": {
+    "lat": 15.4168347,
+    "lon": 74.0833157
+  },
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Dharbandora",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "Primary Health Centre, Dharbandora",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1430321708,
+  "center": {
+    "lat": 15.5296387,
+    "lon": 74.0074119
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Government High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1430321730,
+  "center": {
+    "lat": 15.5861454,
+    "lon": 74.0292800
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shree Bhumika Higher Secondary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1432483550,
+  "center": {
+    "lat": 15.5498183,
+    "lon": 74.0530872
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "ITI Honda"
+  }
+},
+{
+  "type": "way",
+  "id": 1442807321,
+  "center": {
+    "lat": 15.5439352,
+    "lon": 73.8312768
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Raj Vidya Kender"
+  }
+},
+{
+  "type": "way",
+  "id": 1443860516,
+  "center": {
+    "lat": 15.5557870,
+    "lon": 73.8680195
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1443998017,
+  "center": {
+    "lat": 15.4264249,
+    "lon": 74.0433964
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1443998025,
+  "center": {
+    "lat": 15.4265219,
+    "lon": 74.0481453
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Khandepar School"
+  }
+},
+{
+  "type": "way",
+  "id": 1451937611,
+  "center": {
+    "lat": 15.5507346,
+    "lon": 73.8246270
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1452243787,
+  "center": {
+    "lat": 15.5600870,
+    "lon": 73.9831621
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1452689336,
+  "center": {
+    "lat": 15.5807275,
+    "lon": 73.7921781
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "School"
+  }
+},
+{
+  "type": "way",
+  "id": 1452696418,
+  "center": {
+    "lat": 15.5306401,
+    "lon": 73.8409963
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Shiksha Niketan School"
+  }
+},
+{
+  "type": "way",
+  "id": 1452696420,
+  "center": {
+    "lat": 15.5306255,
+    "lon": 73.8407392
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Nisha's Play School"
+  }
+},
+{
+  "type": "way",
+  "id": 1457961383,
+  "center": {
+    "lat": 15.5254839,
+    "lon": 73.8461408
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Good Shepherd School"
+  }
+},
+{
+  "type": "way",
+  "id": 1459805946,
+  "center": {
+    "lat": 15.6213595,
+    "lon": 73.7694352
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Govt. Primary School Bamanwada"
+  }
+},
+{
+  "type": "way",
+  "id": 1466791296,
+  "center": {
+    "lat": 15.5841516,
+    "lon": 73.9592994
+  },
+  "tags": {
+    "addr:district": "North Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Bicholim",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "PHC, Bicholim",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1466791324,
+  "center": {
+    "lat": 15.5885452,
+    "lon": 73.9482378
+  },
+  "tags": {
+    "addr:city": "Bicholim",
+    "addr:district": "North Goa",
+    "addr:postcode": "403504",
+    "addr:street": "Bicholim Market Road",
+    "amenity": "school",
+    "name": "Government High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1474237499,
+  "center": {
+    "lat": 15.2790984,
+    "lon": 73.9223201
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Government Middle School",
+    "name:en": "Government Middle School"
+  }
+},
+{
+  "type": "way",
+  "id": 1475179940,
+  "center": {
+    "lat": 15.2610809,
+    "lon": 73.9450769
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Selasians Of Don Bosco"
+  }
+},
+{
+  "type": "way",
+  "id": 1482945157,
+  "center": {
+    "lat": 15.3826451,
+    "lon": 73.9814360
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1489499509,
+  "center": {
+    "lat": 15.4945462,
+    "lon": 73.8316498
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "People's High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1501402242,
+  "center": {
+    "lat": 15.5788621,
+    "lon": 73.8256256
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1505956486,
+  "center": {
+    "lat": 15.4651512,
+    "lon": 73.8632060
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Goa Medical College"
+  }
+},
+{
+  "type": "way",
+  "id": 1514035684,
+  "center": {
+    "lat": 15.2909089,
+    "lon": 73.9804946
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Chowgule College"
+  }
+},
+{
+  "type": "way",
+  "id": 1524039619,
+  "center": {
+    "lat": 15.4988658,
+    "lon": 73.8269478
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Government Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1539956269,
+  "center": {
+    "lat": 15.2162904,
+    "lon": 74.0779876
+  },
+  "tags": {
+    "addr:district": "South Goa",
+    "addr:state": "Goa",
+    "addr:subdistrict": "Quepem",
+    "amenity": "hospital",
+    "description": "Primary Health Centre",
+    "healthcare": "centre",
+    "name": "Primary Health Centre, Quepem",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 1539967355,
+  "center": {
+    "lat": 15.2088800,
+    "lon": 74.0682886
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Pope John XXIII High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1547604856,
+  "center": {
+    "lat": 15.2219064,
+    "lon": 74.0871111
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1550629843,
+  "center": {
+    "lat": 15.3891104,
+    "lon": 73.8510069
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Government Middle School"
+  }
+},
+{
+  "type": "way",
+  "id": 1550629880,
+  "center": {
+    "lat": 15.3948293,
+    "lon": 73.8363942
+  },
+  "tags": {
+    "amenity": "hospital",
+    "name": "VM Salgaoncar Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1550629881,
+  "center": {
+    "lat": 15.3961481,
+    "lon": 73.8394493
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Regina Mundi School"
+  }
+},
+{
+  "type": "way",
+  "id": 1575459002,
+  "center": {
+    "lat": 15.2923424,
+    "lon": 74.0064848
+  },
+  "tags": {
+    "amenity": "school",
+    "education": "school",
+    "name": "Little Fingers Primary School"
+  }
+},
+{
+  "type": "way",
+  "id": 1575669463,
+  "center": {
+    "lat": 15.4873046,
+    "lon": 73.8749856
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1577448419,
+  "center": {
+    "lat": 15.2807413,
+    "lon": 73.9584723
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Old Presentation Convent High School"
+  }
+},
+{
+  "type": "way",
+  "id": 1584453868,
+  "center": {
+    "lat": 15.5461897,
+    "lon": 73.8001756
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "CMS Polyclinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1585789992,
+  "center": {
+    "lat": 15.5785195,
+    "lon": 73.8702622
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Auxilium Convent School"
+  }
+},
+{
+  "type": "way",
+  "id": 1586184384,
+  "center": {
+    "lat": 15.4849540,
+    "lon": 74.0348844
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "relation",
+  "id": 15085872,
+  "center": {
+    "lat": 15.4578216,
+    "lon": 73.8337630
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Goa University",
+    "type": "multipolygon",
+    "wikidata": "Q5575117"
+  }
+},
+{
+  "type": "relation",
+  "id": 16349605,
+  "center": {
+    "lat": 15.2690253,
+    "lon": 73.9662427
+  },
+  "tags": {
+    "addr:city": "Margao",
+    "amenity": "hospital",
+    "name": "Victor Hospital",
+    "type": "multipolygon",
+    "website": "https://www.victorhospital.com/"
+  }
+},
+{
+  "type": "relation",
+  "id": 18515831,
+  "center": {
+    "lat": 15.4932046,
+    "lon": 73.9186938
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Central Coastal Agricultural Research Institute",
+    "short_name": "ICAR-CCARI",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 19581607,
+  "center": {
+    "lat": 15.4860361,
+    "lon": 73.8262824
+  },
+  "tags": {
+    "amenity": "college",
+    "name": "Goa College Of Architecture",
+    "type": "multipolygon",
+    "website": "https://gcarch.goa.gov.in/"
+  }
+}
+
+  ]
+}

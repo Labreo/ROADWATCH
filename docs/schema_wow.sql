@@ -157,3 +157,62 @@ BEGIN
 END $$;
 
 
+
+-- Road twin: real road centre lines and nearby buildings/landmarks from
+-- OpenStreetMap (ODbL), cached so the twin works offline after first load.
+CREATE TABLE IF NOT EXISTS road_osm_lines (
+    road_id INT PRIMARY KEY REFERENCES roads(id) ON DELETE CASCADE,
+    geom GEOMETRY(LineString, 4326) NOT NULL,
+    osm_ways INT NOT NULL,
+    fetched_at TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS road_osm_tiles (
+    road_id INT NOT NULL REFERENCES roads(id) ON DELETE CASCADE,
+    tile INT NOT NULL,                       -- 500 m piece of the centre line
+    features JSONB NOT NULL,
+    fetched_at TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (road_id, tile)
+);
+
+-- Route new reports to the nearest road using the real OpenStreetMap centre
+-- line where the Road Twin has cached it (the stored sample lines are rough).
+CREATE OR REPLACE FUNCTION auto_route_complaint()
+RETURNS TRIGGER AS $$
+BEGIN
+    IF NEW.road_id IS NULL THEN
+        SELECT r.id INTO NEW.road_id
+        FROM roads r LEFT JOIN road_osm_lines o ON o.road_id = r.id
+        WHERE ST_DWithin(COALESCE(o.geom, r.geom)::geography, NEW.geom::geography, 20)
+        ORDER BY COALESCE(o.geom, r.geom)::geography <-> NEW.geom::geography
+        LIMIT 1;
+    END IF;
+    IF NEW.assigned_authority_id IS NULL THEN
+        SELECT a.id INTO NEW.assigned_authority_id
+        FROM authorities a
+        WHERE ST_Contains(a.geom_boundary, NEW.geom)
+        ORDER BY ST_Area(a.geom_boundary)
+        LIMIT 1;
+    END IF;
+    IF NEW.assigned_authority_id IS NULL AND NEW.road_id IS NOT NULL THEN
+        SELECT r.authority_id INTO NEW.assigned_authority_id FROM roads r WHERE r.id = NEW.road_id;
+    END IF;
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+-- ---------------------------------------------------------------------------
+-- Sample cluster for the "resurface the whole stretch" rule (Road Twin):
+-- three more sample pothole reports on Marine Drive within 100 m of the
+-- existing two, so the stretch holds 4 separate potholes. Mumbai sample data.
+-- Idempotent: keyed on the title.
+-- ---------------------------------------------------------------------------
+INSERT INTO complaints (title, description, category, status, priority, geom)
+SELECT v.title, 'Sample report for the resurfacing-stretch demo.', 'pothole', 'routed', 3,
+       ST_LineInterpolatePoint(line.g, LEAST(1, v.along_m / ST_Length(line.g::geography)))
+FROM (VALUES ('Sample: pothole by Wilson Gymkhana', 1440.0),
+             ('Sample: pothole near the promenade steps', 1466.0),
+             ('Sample: pothole opposite Parsi Gymkhana', 1493.0)) AS v(title, along_m)
+CROSS JOIN LATERAL (SELECT COALESCE(o.geom, r.geom) AS g FROM roads r LEFT JOIN road_osm_lines o ON o.road_id = r.id
+                    WHERE r.road_code = 'MARINE-DR-01') AS line
+WHERE NOT EXISTS (SELECT 1 FROM complaints c WHERE c.title = v.title);

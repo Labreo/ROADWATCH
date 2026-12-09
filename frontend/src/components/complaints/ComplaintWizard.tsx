@@ -23,7 +23,7 @@ import {
 } from 'lucide-react';
 import dynamic from 'next/dynamic';
 import { routeComplaint, RoutingResult } from '@/services/routingEngine';
-import { API_BASE } from '@/services/api';
+import { API_BASE, apiGet, apiPost, loadSession } from '@/services/api';
 import { OfflineSyncManager } from '@/services/offlineSync';
 import { refreshLiveData } from '@/services/liveData';
 import { ComplaintCategory, Complaint, Road } from '@/types';
@@ -88,6 +88,12 @@ const REPORT_CATEGORIES: { value: ComplaintCategory; label: string }[] = [
   { value: 'missing_signage', label: 'Missing signage' },
 ];
 
+/** An open report near the spot being reported (from /screens/road-twin/nearby). */
+interface NearbyReport {
+  id: number; title: string; category: string; status: string; distance_m: number;
+  road_id: number | null; road_name: string | null; along_m: number | null; confirmations: number;
+}
+
 export default function ComplaintWizard() {
   const { 
     isReporting, 
@@ -98,6 +104,11 @@ export default function ComplaintWizard() {
   } = useStore();
 
   const [step, setStep] = useState(1);
+  // Duplicate check: open reports within 25 m of the spot, offered as "the same pothole?".
+  const [nearby, setNearby] = useState<NearbyReport[]>([]);
+  const [confirmed, setConfirmed] = useState<{ id: number; message: string } | null>(null);
+  const [confirmError, setConfirmError] = useState<string | null>(null);
+  const [confirmingId, setConfirmingId] = useState<number | null>(null);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [photoError, setPhotoError] = useState<string | null>(null);
   const [photoPreview, setPhotoPreview] = useState<string | null>(null);
@@ -306,6 +317,43 @@ export default function ComplaintWizard() {
     }
   }, [step, coordinates, associatedRoadId]);
 
+  useEffect(() => {
+    if (step !== 4) return;
+    let live = true;
+    const timer = setTimeout(() => {
+      apiGet<{ reports: NearbyReport[] }>(`/screens/road-twin/nearby?lat=${coordinates[0]}&lon=${coordinates[1]}`)
+        .then(res => { if (live) setNearby(res.reports); })
+        .catch(() => { if (live) setNearby([]); });
+    }, 300);
+    return () => { live = false; clearTimeout(timer); };
+  }, [step, coordinates]);
+
+  const confirmExisting = async (r: NearbyReport) => {
+    setConfirmingId(r.id);
+    setConfirmError(null);
+    try {
+      const res = await apiPost<{ auto_action: string | null }>(`/screens/civic-trust/${r.id}/verify`, {
+        vote_type: 'confirm_hazard',
+        verifier_name: loadSession()?.user.display_name ?? 'Citizen',
+        distance_m: Math.min(500, r.distance_m),
+        comment: 'Confirmed while reporting, instead of filing a duplicate.',
+      });
+      setConfirmed({ id: r.id, message: res.auto_action ?? `Your confirmation was added to report #${r.id}.` });
+      refreshLiveData();
+    } catch (err) {
+      setConfirmError(err instanceof Error ? err.message : 'Could not add your confirmation.');
+    } finally {
+      setConfirmingId(null);
+    }
+  };
+
+  const viewInTwin = (r: NearbyReport) => {
+    if (r.road_id == null) return;
+    useStore.getState().setRoadTwinFocus({ roadId: r.road_id, startM: r.along_m ?? 0 });
+    handleClose();
+    useStore.getState().setActiveView('roadtwin');
+  };
+
   // Submit Handler
   const handleSubmit = async () => {
     if (!routingInfo) return;
@@ -347,6 +395,9 @@ export default function ComplaintWizard() {
 
   const resetForm = () => {
     setStep(1);
+    setNearby([]);
+    setConfirmed(null);
+    setConfirmError(null);
     setManualEntry(false);
     setTitle('');
     setDescription('');
@@ -770,7 +821,49 @@ export default function ComplaintWizard() {
               )}
             </div>
 
-            <div className="space-y-2 pt-2">
+            {nearby.length > 0 && !confirmed && (
+              <div className="mt-3 space-y-2 rounded-xl border border-amber-400/40 bg-amber-500/10 p-3">
+                <p className="text-[11px] font-bold text-amber-200">
+                  Already reported? {nearby.length} open report{nearby.length > 1 ? 's' : ''} within 25 m of this spot.
+                </p>
+                <p className="text-[10px] leading-4 text-amber-100/80">If it is the same pothole, confirm it instead of filing a new one. Confirmations raise its priority.</p>
+                {nearby.map(r => (
+                  <div key={r.id} className="rounded-lg border border-white/[0.08] bg-slate-950/60 p-2">
+                    <p className="text-[11px] font-semibold text-slate-100">#{r.id} · {r.title}</p>
+                    <p className="text-[10px] text-slate-400">
+                      {r.distance_m.toFixed(0)} m away{r.road_name ? ` · ${r.road_name}` : ''} · {r.confirmations} confirmation{r.confirmations === 1 ? '' : 's'} · {r.status.replace('_', ' ')}
+                    </p>
+                    <div className="mt-1.5 flex gap-1.5">
+                      <button type="button" onClick={() => confirmExisting(r)} disabled={confirmingId !== null}
+                        className="flex-1 rounded-lg bg-amber-400 px-2 py-1.5 text-[10px] font-black uppercase tracking-wider text-slate-950 hover:bg-amber-300 disabled:opacity-60">
+                        {confirmingId === r.id ? 'Confirming…' : 'Same pothole: +1'}
+                      </button>
+                      {r.road_id != null && (
+                        <button type="button" onClick={() => viewInTwin(r)}
+                          className="rounded-lg border border-white/[0.12] px-2 py-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-200 hover:bg-white/[0.05]">
+                          View in 3D
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                ))}
+                {confirmError && <p role="alert" className="text-[10px] text-rose-300">{confirmError}</p>}
+              </div>
+            )}
+
+            {confirmed && (
+              <div role="status" className="mt-3 space-y-2 rounded-xl border border-emerald-400/40 bg-emerald-500/10 p-3">
+                <p className="text-[11px] font-bold text-emerald-200">Thanks: you confirmed report #{confirmed.id} instead of filing a duplicate.</p>
+                <p className="text-[10px] leading-4 text-emerald-100/80">{confirmed.message}</p>
+                <button type="button" onClick={handleClose}
+                  className="w-full rounded-lg bg-emerald-400 py-2 text-[10px] font-black uppercase tracking-wider text-slate-950 hover:bg-emerald-300">
+                  Done
+                </button>
+              </div>
+            )}
+
+            {/* Confirmed an existing report instead: nothing left to publish. */}
+            <div className={`space-y-2 pt-2 ${confirmed ? 'hidden' : ''}`}>
               {submitError && (
                 <p role="alert" className="rounded-lg border border-rose-400/40 bg-rose-500/10 px-3 py-2 text-[11px] leading-4 text-rose-300">
                   {submitError}

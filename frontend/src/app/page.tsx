@@ -60,6 +60,7 @@ import ContractorsScreen from '@/components/live/ContractorsScreen';
 import RegionsScreen from '@/components/live/RegionsScreen';
 import DatabaseScreen from '@/components/live/DatabaseScreen';
 import BumpRadar from '@/components/live/BumpRadar';
+import RoadTwinScreen from '@/components/live/RoadTwinScreen';
 import SensorsScreen from '@/components/live/SensorsScreen';
 import PlaybackScreen from '@/components/live/PlaybackScreen';
 import MyReportsScreen from '@/components/live/MyReportsScreen';
@@ -860,6 +861,15 @@ export default function Page() {
       )}
       {!isChatDriven && activeView === 'database' && !isStaff && (
         <AdminRestrictedView />
+      )}
+
+      {/* ROAD TWIN: whole stretch of road with buildings, landmarks and potholes (public) */}
+      {!isChatDriven && activeView === 'roadtwin' && (
+        <ErrorBoundary>
+          <div className="flex-1 min-h-0 overflow-y-auto pr-1">
+            <RoadTwinScreen />
+          </div>
+        </ErrorBoundary>
       )}
 
       {/* VIEW 12: SHOWCASE COCKPIT */}

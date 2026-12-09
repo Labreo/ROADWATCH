@@ -22,6 +22,7 @@ from app.api.public import router as public_router
 from app.api.auth import router as auth_router
 from app.api.screens import router as screens_router
 from app.api.wow import router as wow_router
+from app.api.road_twin import router as road_twin_router
 from app.api.db_explorer import router as db_explorer_router
 from app.api.procurement import router as procurement_router
 from app.api.budget import router as budget_router
@@ -94,6 +95,7 @@ app.include_router(public_router, prefix="/api/v1")
 app.include_router(auth_router, prefix="/api/v1")
 app.include_router(screens_router, prefix="/api/v1")
 app.include_router(wow_router, prefix="/api/v1")
+app.include_router(road_twin_router, prefix="/api/v1")
 app.include_router(db_explorer_router, prefix="/api/v1")
 
 

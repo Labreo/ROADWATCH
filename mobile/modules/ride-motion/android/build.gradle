@@ -1,0 +1,15 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'in.roadwatch'
+version = '0.1.0'
+
+android {
+  namespace "expo.modules.ridemotion"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+  }
+}

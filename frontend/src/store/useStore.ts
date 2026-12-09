@@ -27,7 +27,8 @@ export type AppView =
   | 'monsoon'
   | 'civictrust'
   | 'safecorridor'
-  | 'mobile_deck';
+  | 'mobile_deck'
+  | 'roadtwin';
 
 export interface Pothole3DModalState {
   open: boolean;
@@ -155,6 +156,9 @@ interface AppState {
   regionCode: string;
   /** Bumped each time live database rows replace the shared data arrays. */
   liveDataVersion: number;
+  /** Road and chainage the Road Twin should open on next (e.g. from a duplicate-report prompt). */
+  roadTwinFocus: { roadId: number; startM: number } | null;
+  setRoadTwinFocus: (focus: { roadId: number; startM: number } | null) => void;
   setRegionCode: (code: string) => void;
 
   // Exchange Rate State
@@ -390,6 +394,8 @@ export const useStore = create<AppState>((set, get) => {
     // Region State
     regionCode: 'IN',
     liveDataVersion: 0,
+    roadTwinFocus: null,
+    setRoadTwinFocus: (focus) => set({ roadTwinFocus: focus }),
     setRegionCode: (code) => {
       set({ regionCode: code });
       if (typeof window !== 'undefined') {
